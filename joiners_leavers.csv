@@ -1,0 +1,2136 @@
+Status,Issuer,Code,Date
+Joiner,Ciena,CIEN.N ,2026-02-09 00:00:00
+Leaver,Dayforce,DAY.N^B26 (expired),2026-02-09 00:00:00
+Leaver,Versant Media,VSNT.OQ ,2026-01-06 00:00:00
+Joiner,Versant Media,VSNT.OQ ,2026-01-05 00:00:00
+Joiner,CRH,CRH.N ,2025-12-22 00:00:00
+Joiner,Carvana,CVNA.N ,2025-12-22 00:00:00
+Joiner,Comfort Sys,FIX.N ,2025-12-22 00:00:00
+Leaver,LKQ,LKQ.OQ ,2025-12-22 00:00:00
+Leaver,Mohawk Inds,MHK.N ,2025-12-22 00:00:00
+Leaver,Solstice Advance,SOLS.OQ ,2025-12-22 00:00:00
+Joiner,Ares Management,ARES.N ,2025-12-11 00:00:00
+Leaver,Kellanova,K.N^L25 (expired),2025-12-11 00:00:00
+Leaver,Interpublic Grp,IPG.N^K25 (expired),2025-11-28 00:00:00
+Joiner,Sandisk US,SNDK.OQ ,2025-11-28 00:00:00
+Leaver,Eastman Chemical,EMN.N ,2025-11-04 00:00:00
+Joiner,Qnity Electronic,Q.N ,2025-11-03 00:00:00
+Leaver,Carmax,KMX.N ,2025-10-31 00:00:00
+Joiner,Solstice Advance,SOLS.OQ ,2025-10-30 00:00:00
+Joiner,Applovin,APP.OQ ,2025-09-22 00:00:00
+Leaver,Caesars Entertai,CZR.OQ ,2025-09-22 00:00:00
+Joiner,EMCOR Grp,EME.N ,2025-09-22 00:00:00
+Leaver,Enphase Energy,ENPH.OQ ,2025-09-22 00:00:00
+Leaver,MarketAxess,MKTX.OQ ,2025-09-22 00:00:00
+Joiner,Robinhood,HOOD.OQ ,2025-09-22 00:00:00
+Joiner,Intractive Brk,IBKR.OQ ,2025-08-28 00:00:00
+Leaver,Walgreens Hldg,WBA.OQ^H25 (expired),2025-08-28 00:00:00
+Joiner,Block,XYZ.N ,2025-07-23 00:00:00
+Leaver,Hess,HES.N^G25 (expired),2025-07-23 00:00:00
+Leaver,ANSYS,ANSS.OQ^G25 (expired),2025-07-18 00:00:00
+Joiner,Trade Desk,TTD.OQ ,2025-07-18 00:00:00
+Joiner,Datadog,DDOG.OQ ,2025-07-09 00:00:00
+Leaver,Juniper Networks,JNPR.N^G25 (expired),2025-07-09 00:00:00
+Leaver,Ralliant,RAL.N ,2025-07-01 00:00:00
+Joiner,Ralliant,RAL.N ,2025-06-30 00:00:00
+Joiner,Coinbase Glo,COIN.OQ ,2025-05-19 00:00:00
+Leaver,Discover Fincl,DFS.N^E25 (expired),2025-05-19 00:00:00
+Leaver,Borgwarner,BWA.N ,2025-03-24 00:00:00
+Leaver,Celanese US DE,CE.N ,2025-03-24 00:00:00
+Joiner,DoorDash,DASH.OQ ,2025-03-24 00:00:00
+Joiner,Expand Energy,EXE.OQ ,2025-03-24 00:00:00
+Leaver,FMC,FMC.N ,2025-03-24 00:00:00
+Joiner,TKO Grp Hldgs,TKO.N ,2025-03-24 00:00:00
+Leaver,Teleflex,TFX.N ,2025-03-24 00:00:00
+Joiner,Williams-Sonoma,WSM.N ,2025-03-24 00:00:00
+Leaver,Sandisk US,SNDK.OQ ,2025-02-25 00:00:00
+Joiner,Sandisk US,SNDK.OQ ,2025-02-24 00:00:00
+Leaver,Millrose Propts,MRP.N ,2025-02-10 00:00:00
+Joiner,Millrose Propts,MRP.N ,2025-01-21 00:00:00
+Leaver,Amentum Hldgs,AMTM.N ,2024-12-23 00:00:00
+Joiner,Apollo Global,APO.N ,2024-12-23 00:00:00
+Leaver,Catalent,CTLT.N^L24 (expired),2024-12-23 00:00:00
+Joiner,LII,LII.N ,2024-12-23 00:00:00
+Leaver,Qorvo,QRVO.OQ ,2024-12-23 00:00:00
+Joiner,Workday,WDAY.OQ ,2024-12-23 00:00:00
+Leaver,Marathn Oil,MRO.N^K24 (expired),2024-11-26 00:00:00
+Joiner,Texas Pac Land,TPL.N ,2024-11-26 00:00:00
+Leaver,Bath & Body,BBWI.N ,2024-10-01 00:00:00
+Joiner,Amentum Hldgs,AMTM.N ,2024-09-30 00:00:00
+Leaver,American Airline,AAL.OQ ,2024-09-23 00:00:00
+Leaver,Bio Rad,BIO.N ,2024-09-23 00:00:00
+Joiner,Dell Tech,DELL.N ,2024-09-23 00:00:00
+Leaver,ETSY,ETSY.N ,2024-09-23 00:00:00
+Joiner,Erie Indemnity,ERIE.OQ ,2024-09-23 00:00:00
+Joiner,Palantir Tech,PLTR.OQ ,2024-09-23 00:00:00
+Joiner,Smurfit WestRock,SW.N ,2024-07-08 00:00:00
+Leaver,WestRock Co,WRK.N^G24 (expired),2024-07-08 00:00:00
+Leaver,Comerica,CMA.N^B26 (expired),2024-06-24 00:00:00
+Joiner,CrowdStrike Hldg,CRWD.OQ ,2024-06-24 00:00:00
+Joiner,GoDaddy,GDDY.N ,2024-06-24 00:00:00
+Leaver,Illumina,ILMN.OQ ,2024-06-24 00:00:00
+Joiner,KKR & Co,KKR.N ,2024-06-24 00:00:00
+Leaver,Robert Half,RHI.N ,2024-06-24 00:00:00
+Leaver,Pioneer Natl Rsc,PXD.N^E24 (expired),2024-05-08 00:00:00
+Joiner,Vistra Corp,VST.N ,2024-05-08 00:00:00
+Leaver,Dentsply Sirona,XRAY.OQ ,2024-04-03 00:00:00
+Leaver,VF,VFC.N ,2024-04-03 00:00:00
+Joiner,GE Vernova,GEV.N ,2024-04-02 00:00:00
+Joiner,Solventum,SOLV.N ,2024-04-01 00:00:00
+Joiner,Deckers Outdoor,DECK.N ,2024-03-18 00:00:00
+Joiner,Super Micro Comp,SMCI.OQ ,2024-03-18 00:00:00
+Leaver,Whirlpool,WHR.N ,2024-03-18 00:00:00
+Leaver,Zions Bancorp,ZION.OQ ,2024-03-18 00:00:00
+Leaver,Alaska Air Group,ALK.N ,2023-12-18 00:00:00
+Joiner,Builders FrstSrc,BLDR.N ,2023-12-18 00:00:00
+Joiner,Jabil,JBL.N ,2023-12-18 00:00:00
+Leaver,Sealed Air,SEE.N ,2023-12-18 00:00:00
+Leaver,Solaredge Tech,SEDG.OQ ,2023-12-18 00:00:00
+Joiner,Uber,UBER.N ,2023-12-18 00:00:00
+Leaver,Activision,ATVI.OQ^J23 (expired),2023-10-18 00:00:00
+Joiner,Hubbell,HUBB.N ,2023-10-18 00:00:00
+Joiner,Lululemon,LULU.OQ ,2023-10-18 00:00:00
+Leaver,Organon,OGN.N ,2023-10-18 00:00:00
+Leaver,DXC Tech,DXC.N ,2023-10-03 00:00:00
+Leaver,WK Kellogg,KLG.N^I25 (expired),2023-10-03 00:00:00
+Joiner,Veralto,VLTO.N ,2023-10-02 00:00:00
+Joiner,WK Kellogg,KLG.N^I25 (expired),2023-10-02 00:00:00
+Joiner,Airbnb,ABNB.OQ ,2023-09-18 00:00:00
+Joiner,Blackstone DE,BX.N ,2023-09-18 00:00:00
+Leaver,LNC,LNC.N ,2023-09-18 00:00:00
+Leaver,Newell Brands,NWL.OQ ,2023-09-18 00:00:00
+Leaver,Advance Auto,AAP.N ,2023-08-25 00:00:00
+Joiner,Kenvue,KVUE.N ,2023-08-25 00:00:00
+Leaver,Fortrea Holdings,FTRE.OQ ,2023-07-06 00:00:00
+Leaver,Phinia,PHIN.N ,2023-07-06 00:00:00
+Joiner,Phinia,PHIN.N ,2023-07-05 00:00:00
+Joiner,Fortrea Holdings,FTRE.OQ ,2023-07-03 00:00:00
+Leaver,DISH Network,DISH.OQ^A24 (expired),2023-06-20 00:00:00
+Joiner,Palo Alto,PANW.OQ ,2023-06-20 00:00:00
+Joiner,Axon Enterprise,AXON.OQ ,2023-05-04 00:00:00
+Leaver,Frst Rep Bk,FRC.N^E23 (expired),2023-05-04 00:00:00
+Joiner,Fair Isaac,FICO.N ,2023-03-20 00:00:00
+Leaver,Lumen Tech,LUMN.N ,2023-03-20 00:00:00
+Joiner,Bunge Global ltd,BG.N ,2023-03-15 00:00:00
+Joiner,Insulet,PODD.OQ ,2023-03-15 00:00:00
+Leaver,SVB Fincl Grp,SIVB.OQ^C23 (expired),2023-03-15 00:00:00
+Leaver,Signature Bank,SBNY.OQ^C23 (expired),2023-03-15 00:00:00
+Leaver,Vornado Realty,VNO.N ,2023-01-05 00:00:00
+Joiner,GE Healthcare,GEHC.OQ ,2023-01-04 00:00:00
+Leaver,Abiomed,ABMD.OQ^L22 (expired),2022-12-22 00:00:00
+Joiner,Steel Dynamics,STLD.OQ ,2022-12-22 00:00:00
+Joiner,First Solar,FSLR.OQ ,2022-12-19 00:00:00
+Leaver,Fortune Brand,FBIN.N ,2022-12-19 00:00:00
+Leaver,MasterBrand,MBC.N ,2022-12-19 00:00:00
+Joiner,MasterBrand,MBC.N ,2022-12-15 00:00:00
+Joiner,Arch Capital Grp,ACGL.OQ ,2022-11-01 00:00:00
+Leaver,Twitter,TWTR.N^J22 (expired),2022-11-01 00:00:00
+Leaver,Nielsen Holdings,NLSN.N^J22 (expired),2022-10-12 00:00:00
+Joiner,Targa Res,TRGP.N ,2022-10-12 00:00:00
+Leaver,Citrix Systems,CTXS.OQ^J22 (expired),2022-10-03 00:00:00
+Leaver,Duke Realty,DRE.N^J22 (expired),2022-10-03 00:00:00
+Joiner,EQT Corp,EQT.N ,2022-10-03 00:00:00
+Joiner,PG&E Us,PCG.N ,2022-10-03 00:00:00
+Joiner,CoStar Grp,CSGP.OQ ,2022-09-19 00:00:00
+Joiner,Invitation Homes,INVH.N ,2022-09-19 00:00:00
+Leaver,PVH,PVH.N ,2022-09-19 00:00:00
+Leaver,Penn Ent,PENN.OQ ,2022-09-19 00:00:00
+Leaver,IPG Photonics,IPGP.OQ ,2022-06-21 00:00:00
+Joiner,Keurig Dr Pepper,KDP.OQ ,2022-06-21 00:00:00
+Joiner,ON Semiconductor,ON.OQ ,2022-06-21 00:00:00
+Leaver,Under Armour,UAA.N ,2022-06-21 00:00:00
+Leaver,Under Armour,UA.N ,2022-06-21 00:00:00
+Leaver,Cerner,CERN.OQ^F22 (expired),2022-06-08 00:00:00
+Joiner,VICI,VICI.N ,2022-06-08 00:00:00
+Leaver,Warner Bros Dis,DISCK.OQ^D22 (expired),2022-04-11 00:00:00
+Joiner,Camden Property,CPT.N ,2022-04-04 00:00:00
+Leaver,Embecta,EMBC.OQ ,2022-04-04 00:00:00
+Leaver,Peoples Uni,PBCT.OQ^D22 (expired),2022-04-04 00:00:00
+Joiner,Embecta,EMBC.OQ ,2022-04-01 00:00:00
+Leaver,IHS Markit,INFO.N^B22 (expired),2022-03-02 00:00:00
+Joiner,Molina Health,MOH.N ,2022-03-02 00:00:00
+Leaver,ZimVie,ZIMV.OQ^J25 (expired),2022-03-02 00:00:00
+Joiner,ZimVie,ZIMV.OQ^J25 (expired),2022-03-01 00:00:00
+Joiner,Nordson,NDSN.OQ ,2022-02-15 00:00:00
+Leaver,Xilinx,XLNX.OQ^B22 (expired),2022-02-15 00:00:00
+Leaver,Gap,GAP.N ,2022-02-03 00:00:00
+Joiner,Constellation PA,CEG.OQ ,2022-02-02 00:00:00
+Joiner,Factset Research,FDS.N ,2021-12-20 00:00:00
+Leaver,Hanesbrands,HBI.N^L25 (expired),2021-12-20 00:00:00
+Leaver,Leggett & Platt,LEG.N ,2021-12-20 00:00:00
+Joiner,Signature Bank,SBNY.OQ^C23 (expired),2021-12-20 00:00:00
+Joiner,Solaredge Tech,SEDG.OQ ,2021-12-20 00:00:00
+Leaver,Western Union,WU.N ,2021-12-20 00:00:00
+Joiner,EPAM,EPAM.N ,2021-12-14 00:00:00
+Leaver,KC Southern,KSU.N^L21 (expired),2021-12-14 00:00:00
+Leaver,Orion Propts MD,ONL.N ,2021-11-16 00:00:00
+Joiner,Orion Propts MD,ONL.N ,2021-11-15 00:00:00
+Leaver,Kyndryl Holdings,KD.N ,2021-11-05 00:00:00
+Joiner,Kyndryl Holdings,KD.N ,2021-11-04 00:00:00
+Leaver,Sylvamo,SLVM.N ,2021-10-04 00:00:00
+Joiner,Sylvamo,SLVM.N ,2021-10-01 00:00:00
+Joiner,Brown & Brown,BRO.N ,2021-09-20 00:00:00
+Joiner,Dayforce,DAY.N^B26 (expired),2021-09-20 00:00:00
+Joiner,Match Grp,MTCH.OQ ,2021-09-20 00:00:00
+Leaver,Nov,NOV.N ,2021-09-20 00:00:00
+Leaver,Perrigo Company,PRGO.N ,2021-09-20 00:00:00
+Leaver,Unum Group,UNM.N ,2021-09-20 00:00:00
+Joiner,Bio-Techne,TECH.OQ ,2021-08-30 00:00:00
+Leaver,Maxim Integrated,MXIM.OQ^H21 (expired),2021-08-30 00:00:00
+Leaver,Victoria's Secre,VSCO.N ,2021-08-04 00:00:00
+Joiner,Victoria's Secre,VSCO.N ,2021-08-03 00:00:00
+Leaver,Alexion Pharmas,ALXN.OQ^G21 (expired),2021-07-21 00:00:00
+Joiner,Moderna,MRNA.OQ ,2021-07-21 00:00:00
+Leaver,DT Midstream,DTM.N ,2021-07-02 00:00:00
+Joiner,DT Midstream,DTM.N ,2021-07-01 00:00:00
+Leaver,HF Sinclair,DINO.N ,2021-06-04 00:00:00
+Joiner,Organon,OGN.N ,2021-06-03 00:00:00
+Joiner,Charles River Lb,CRL.N ,2021-05-14 00:00:00
+Leaver,FLIR System,FLIR.OQ^E21 (expired),2021-05-14 00:00:00
+Joiner,PTC,PTC.OQ ,2021-04-20 00:00:00
+Leaver,Varian Med Syst,VAR.N^D21 (expired),2021-04-20 00:00:00
+Joiner,Caesars Entertai,CZR.OQ ,2021-03-22 00:00:00
+Leaver,Flowserve,FLS.N ,2021-03-22 00:00:00
+Joiner,Generac Hldg,GNRC.N ,2021-03-22 00:00:00
+Joiner,NXP Semicondtrs,NXPI.OQ ,2021-03-22 00:00:00
+Joiner,Penn Ent,PENN.OQ ,2021-03-22 00:00:00
+Leaver,SL Green Realty,SLG.N ,2021-03-22 00:00:00
+Leaver,Vontier,VNT.N ,2021-03-22 00:00:00
+Leaver,Xerox Hlngs,XRX.OQ ,2021-03-22 00:00:00
+Joiner,Monolithic Power,MPWR.OQ ,2021-02-12 00:00:00
+Leaver,TechnipFMC,FTI.N ,2021-02-12 00:00:00
+Leaver,Concho Resources,CXO.N^A21 (expired),2021-01-21 00:00:00
+Joiner,Trimble,TRMB.OQ ,2021-01-21 00:00:00
+Joiner,Enphase Energy,ENPH.OQ ,2021-01-07 00:00:00
+Leaver,Tiffany,TIF.N^A21 (expired),2021-01-07 00:00:00
+Leaver,Aimco,AIV.N ,2020-12-21 00:00:00
+Leaver,Apartment Income,AIRC.N^F24 (expired),2020-12-21 00:00:00
+Joiner,Tesla,TSLA.OQ ,2020-12-21 00:00:00
+Joiner,Apartment Income,AIRC.N^F24 (expired),2020-12-15 00:00:00
+Leaver,Noble Energy,NBL.OQ^J20 (expired),2020-10-12 00:00:00
+Joiner,Vontier,VNT.N ,2020-10-09 00:00:00
+Leaver,E*TRADE Financl,ETFC.OQ^J20 (expired),2020-10-07 00:00:00
+Joiner,Pool,POOL.OQ ,2020-10-07 00:00:00
+Joiner,Catalent,CTLT.N^L24 (expired),2020-09-21 00:00:00
+Leaver,Coty,COTY.N ,2020-09-21 00:00:00
+Joiner,ETSY,ETSY.N ,2020-09-21 00:00:00
+Leaver,H&R Block,HRB.N ,2020-09-21 00:00:00
+Leaver,Kohls,KSS.N ,2020-09-21 00:00:00
+Joiner,Teradyne,TER.OQ ,2020-09-21 00:00:00
+Joiner,Bio Rad,BIO.N ,2020-06-22 00:00:00
+Leaver,Bread Fincl Hldg,BFH.N ,2020-06-22 00:00:00
+Leaver,Harley Davidson,HOG.N ,2020-06-22 00:00:00
+Leaver,Nordstrom,JWN.N^E25 (expired),2020-06-22 00:00:00
+Joiner,Teledyne Tech,TDY.N ,2020-06-22 00:00:00
+Joiner,Tyler Tech,TYL.N ,2020-06-22 00:00:00
+Leaver,Helmerich,HP.N ,2020-05-22 00:00:00
+Joiner,West Pharm Svc,WST.N ,2020-05-22 00:00:00
+Leaver,Allergan,AGN.N^E20 (expired),2020-05-12 00:00:00
+Leaver,Capri Holdings,CPRI.N ,2020-05-12 00:00:00
+Joiner,Dexcom,DXCM.OQ ,2020-05-12 00:00:00
+Joiner,Dominos Pizza,DPZ.OQ ,2020-05-12 00:00:00
+Leaver,Macy's,M.N ,2020-04-06 00:00:00
+Leaver,Raytheon,RTN.N^D20 (expired),2020-04-06 00:00:00
+Joiner,Carrier Global,CARR.N ,2020-04-03 00:00:00
+Joiner,Otis Worldwide,OTIS.N ,2020-04-03 00:00:00
+Leaver,Coterra,XEC.N^J21 (expired),2020-03-03 00:00:00
+Joiner,Ingersoll Ran,IR.N ,2020-02-03 00:00:00
+Joiner,Paycom Software,PAYC.N ,2020-01-28 00:00:00
+Leaver,WellCare Health,WCG.N^A20 (expired),2020-01-28 00:00:00
+Leaver,Affiliated Mngrs,AMG.N ,2019-12-23 00:00:00
+Joiner,Live Nation,LYV.N ,2019-12-23 00:00:00
+Leaver,Macerich,MAC.N ,2019-12-23 00:00:00
+Joiner,STERIS,STE.N ,2019-12-23 00:00:00
+Leaver,Tripadvisor,TRIP.OQ ,2019-12-23 00:00:00
+Joiner,Zebra Tech,ZBRA.OQ ,2019-12-23 00:00:00
+Joiner,Old Dominion,ODFL.OQ ,2019-12-09 00:00:00
+Leaver,SunTrust Banks,STI.N^L19 (expired),2019-12-09 00:00:00
+Leaver,Viacom,VIAB.OQ^L19 (expired),2019-12-05 00:00:00
+Joiner,W R Berkley,WRB.N ,2019-12-05 00:00:00
+Leaver,Celgene,CELG.OQ^K19 (expired),2019-11-21 00:00:00
+Joiner,ServiceNow,NOW.N ,2019-11-21 00:00:00
+Joiner,LVSC,LVS.N ,2019-10-03 00:00:00
+Leaver,Nektar,NKTR.OQ ,2019-10-03 00:00:00
+Leaver,Jefferies Fincl,JEF.N ,2019-09-26 00:00:00
+Joiner,NVR,NVR.N ,2019-09-26 00:00:00
+Joiner,CDW Corp,CDW.OQ ,2019-09-23 00:00:00
+Leaver,TSYS,TSS.N^I19 (expired),2019-09-23 00:00:00
+Leaver,Anadarko Petrol,APC.N^H19 (expired),2019-08-09 00:00:00
+Leaver,Foot Locker,FL.N^I25 (expired),2019-08-09 00:00:00
+Joiner,IDEX,IEX.N ,2019-08-09 00:00:00
+Joiner,Leidos Holdings,LDOS.N ,2019-08-09 00:00:00
+Leaver,Red Hat,RHT.N^G19 (expired),2019-07-15 00:00:00
+Joiner,T-Mobile US,TMUS.OQ ,2019-07-15 00:00:00
+Leaver,L3 Tech,LLL.N^G19 (expired),2019-07-01 00:00:00
+Joiner,MarketAxess,MKTX.OQ ,2019-07-01 00:00:00
+Joiner,Amcr,AMCR.N ,2019-06-07 00:00:00
+Leaver,Mattel,MAT.OQ ,2019-06-07 00:00:00
+Leaver,Fluor,FLR.N ,2019-06-04 00:00:00
+Joiner,Corteva,CTVA.N ,2019-06-03 00:00:00
+Leaver,Kontoor Brands,KTB.N ,2019-05-24 00:00:00
+Joiner,Kontoor Brands,KTB.N ,2019-05-23 00:00:00
+Leaver,Brighthouse,BHF.OQ ,2019-04-03 00:00:00
+Joiner,Dow,DOW.N ,2019-04-02 00:00:00
+Leaver,Tfcf,TFCFA.OQ^C19 (expired),2019-03-20 00:00:00
+Leaver,Tfcf,TFCF.OQ^C19 (expired),2019-03-20 00:00:00
+Joiner,Fox,FOXA.OQ ,2019-03-19 00:00:00
+Joiner,Fox,FOX.OQ ,2019-03-19 00:00:00
+Leaver,Goodyear Tire,GT.OQ ,2019-02-27 00:00:00
+Joiner,Westinghouse Air,WAB.N ,2019-02-27 00:00:00
+Joiner,Atmos Energy,ATO.N ,2019-02-15 00:00:00
+Leaver,Ovintiv Exp,NFX.N^B19 (expired),2019-02-15 00:00:00
+Leaver,Covetrus,CVET.OQ^J22 (expired),2019-02-11 00:00:00
+Joiner,Covetrus,CVET.OQ^J22 (expired),2019-02-08 00:00:00
+Leaver,PG&E Us,PCG.N ,2019-01-18 00:00:00
+Joiner,Teleflex,TFX.N ,2019-01-18 00:00:00
+Joiner,Frst Rep Bk,FRC.N^E23 (expired),2019-01-02 00:00:00
+Leaver,SCANA,SCG.N^A19 (expired),2019-01-02 00:00:00
+Joiner,Celanese US DE,CE.N ,2018-12-24 00:00:00
+Leaver,Evernorth Health,ESRX.OQ^L18 (expired),2018-12-24 00:00:00
+Leaver,Aetna,AET.N^K18 (expired),2018-12-03 00:00:00
+Joiner,Diamondback,FANG.OQ ,2018-12-03 00:00:00
+Joiner,Lamb Weston Hldg,LW.N ,2018-12-03 00:00:00
+Joiner,Maxim Integrated,MXIM.OQ^H21 (expired),2018-12-03 00:00:00
+Leaver,Rockwell Collins,COL.N^K18 (expired),2018-12-03 00:00:00
+Leaver,Stericycle,SRCL.OQ^K24 (expired),2018-12-03 00:00:00
+Leaver,EQT Corp,EQT.N ,2018-11-13 00:00:00
+Joiner,JHA,JKHY.OQ ,2018-11-13 00:00:00
+Leaver,CA,CA.OQ^K18 (expired),2018-11-06 00:00:00
+Joiner,Keysight Tech,KEYS.N ,2018-11-06 00:00:00
+Leaver,Resideo Tech,REZI.N ,2018-10-30 00:00:00
+Joiner,Resideo Tech,REZI.N ,2018-10-29 00:00:00
+Leaver,Envision Hlthcr,EVHC.N^J18 (expired),2018-10-11 00:00:00
+Joiner,Fortinet,FTNT.OQ ,2018-10-11 00:00:00
+Leaver,Garrett Motion,GTX.N^I20 (expired),2018-10-02 00:00:00
+Leaver,Andeavor US,ANDV.N^J18 (expired),2018-10-01 00:00:00
+Joiner,Garrett Motion,GTX.N^I20 (expired),2018-10-01 00:00:00
+Joiner,Rollins,ROL.N ,2018-10-01 00:00:00
+Joiner,WellCare Health,WCG.N^A20 (expired),2018-09-17 00:00:00
+Leaver,XL Grp,XL.N^I18 (expired),2018-09-17 00:00:00
+Joiner,Arista Networks,ANET.N ,2018-08-28 00:00:00
+Leaver,GCP Retail,GGP.N^H18 (expired),2018-08-28 00:00:00
+Joiner,Copart,CPRT.OQ ,2018-07-02 00:00:00
+Leaver,Keurig Dr Pepper,KDP.OQ ,2018-07-02 00:00:00
+Joiner,Corpay,CPAY.N ,2018-06-20 00:00:00
+Leaver,Time Warner,TWX.N^F18 (expired),2018-06-20 00:00:00
+Leaver,Acuity,AYI.N ,2018-06-18 00:00:00
+Joiner,Broadridge,BR.N ,2018-06-18 00:00:00
+Joiner,HF Sinclair,DINO.N ,2018-06-18 00:00:00
+Leaver,Range Resource,RRC.N ,2018-06-18 00:00:00
+Leaver,Monsanto,MON.N^F18 (expired),2018-06-07 00:00:00
+Joiner,Twitter,TWTR.N^J22 (expired),2018-06-07 00:00:00
+Joiner,Evergy,EVRG.OQ ,2018-06-05 00:00:00
+Leaver,Navient,NAVI.OQ ,2018-06-05 00:00:00
+Leaver,Peraton Solns,PRSP.N^E21 (expired),2018-06-04 00:00:00
+Joiner,Peraton Solns,PRSP.N^E21 (expired),2018-06-01 00:00:00
+Joiner,Abiomed,ABMD.OQ^L22 (expired),2018-05-31 00:00:00
+Leaver,Travel + Leisure,TNL.N ,2018-05-31 00:00:00
+Leaver,ChampionX,CHX.OQ^G25 (expired),2018-05-10 00:00:00
+Joiner,ChampionX,CHX.OQ^G25 (expired),2018-05-09 00:00:00
+Leaver,nVent Electric,NVT.N ,2018-05-02 00:00:00
+Joiner,nVent Electric,NVT.N ,2018-05-01 00:00:00
+Leaver,CSRA,CSRA.N^D18 (expired),2018-04-04 00:00:00
+Joiner,MSCI,MSCI.N ,2018-04-04 00:00:00
+Leaver,Expand Energy,CHK.N^F20 (expired),2018-03-19 00:00:00
+Joiner,Nektar,NKTR.OQ ,2018-03-19 00:00:00
+Leaver,Patterson,PDCO.OQ^D25 (expired),2018-03-19 00:00:00
+Joiner,SVB Fincl Grp,SIVB.OQ^C23 (expired),2018-03-19 00:00:00
+Leaver,Signet,SIG.N ,2018-03-19 00:00:00
+Joiner,Take-Two,TTWO.OQ ,2018-03-19 00:00:00
+Joiner,IPG Photonics,IPGP.OQ ,2018-03-07 00:00:00
+Leaver,Scripps Networks,SNI.OQ^C18 (expired),2018-03-07 00:00:00
+Leaver,CR Bard,BCR.N^L17 (expired),2018-01-03 00:00:00
+Joiner,Huntington US,HII.N ,2018-01-03 00:00:00
+Leaver,Phinia Holdings,DLPH.N^J20 (expired),2017-12-06 00:00:00
+Joiner,Phinia Holdings,DLPH.N^J20 (expired),2017-12-05 00:00:00
+Leaver,Level 3 Parent,LVLT.N^K17 (expired),2017-10-13 00:00:00
+Joiner,Nrwn Crs Ln Hldg,NCLH.N ,2017-10-13 00:00:00
+Joiner,Cadence Design,CDNS.OQ ,2017-09-18 00:00:00
+Leaver,Staples,SPLS.OQ^I17 (expired),2017-09-18 00:00:00
+Leaver,Dow Chem,DOW.N^I17 (expired),2017-09-01 00:00:00
+Joiner,Dupont De,DD.N ,2017-09-01 00:00:00
+Leaver,EIDP,DD.N^I17 (expired),2017-09-01 00:00:00
+Joiner,SBA Commns,SBAC.OQ ,2017-09-01 00:00:00
+Joiner,IQVIA Hldgs,IQV.N ,2017-08-29 00:00:00
+Leaver,Whole Foods,WFM.OQ^H17 (expired),2017-08-29 00:00:00
+Leaver,AutoNation,AN.N ,2017-08-08 00:00:00
+Joiner,Brighthouse,BHF.OQ ,2017-08-07 00:00:00
+Leaver,20230930-DK,BBBY.OQ^E23 (expired),2017-07-26 00:00:00
+Joiner,A O Smith,AOS.N ,2017-07-26 00:00:00
+Joiner,Duke Realty,DRE.N^J22 (expired),2017-07-26 00:00:00
+Leaver,Keenova,MNK.N^J20 (expired),2017-07-26 00:00:00
+Joiner,MGM Resorts Intl,MGM.N ,2017-07-26 00:00:00
+Leaver,Murphy Oil,MUR.N ,2017-07-26 00:00:00
+Joiner,Packaging Corp,PKG.N ,2017-07-26 00:00:00
+Joiner,Resmed,RMD.N ,2017-07-26 00:00:00
+Leaver,Reynolds Amricn,RAI.N^G17 (expired),2017-07-26 00:00:00
+Leaver,Transocea,RIG.N ,2017-07-26 00:00:00
+Leaver,JBG Smith,JBGS.N ,2017-07-19 00:00:00
+Joiner,JBG Smith,JBGS.N ,2017-07-18 00:00:00
+Joiner,ANSYS,ANSS.OQ^G25 (expired),2017-06-19 00:00:00
+Joiner,Align Technology,ALGN.OQ ,2017-06-19 00:00:00
+Leaver,Altaba,AABA.OQ^J19 (expired),2017-06-19 00:00:00
+Joiner,Everest Group,EG.N ,2017-06-19 00:00:00
+Joiner,Hilton Wrldwide,HLT.N ,2017-06-19 00:00:00
+Leaver,Ryder,R.N ,2017-06-19 00:00:00
+Leaver,Teradata,TDC.N ,2017-06-19 00:00:00
+Leaver,Mead Johnson,MJN.N^F17 (expired),2017-06-15 00:00:00
+Leaver,Cars.com,CARS.N ,2017-06-02 00:00:00
+Joiner,IHS Markit,INFO.N^B22 (expired),2017-06-02 00:00:00
+Leaver,Tegna,TGNA.N ,2017-06-02 00:00:00
+Joiner,Cars.com,CARS.N ,2017-06-01 00:00:00
+Leaver,Dun & Bradstreet,DNB.N^B19 (expired),2017-04-05 00:00:00
+Joiner,Gartner,IT.N ,2017-04-05 00:00:00
+Joiner,DXC Tech,DXC.N ,2017-04-04 00:00:00
+Leaver,Swestn Energy,SWN.N^J24 (expired),2017-04-04 00:00:00
+Joiner,AMD,AMD.OQ ,2017-03-20 00:00:00
+Joiner,Alexandria REE,ARE.N ,2017-03-20 00:00:00
+Leaver,First Solar,FSLR.OQ ,2017-03-20 00:00:00
+Leaver,Frontier Comm,FTR.OQ^D20 (expired),2017-03-20 00:00:00
+Joiner,Raymond James Fi,RJF.N ,2017-03-20 00:00:00
+Leaver,Urban Outfitters,URBN.OQ ,2017-03-20 00:00:00
+Joiner,Synopsys,SNPS.OQ ,2017-03-16 00:00:00
+Joiner,DISH Network,DISH.OQ^A24 (expired),2017-03-13 00:00:00
+Leaver,HARMAN,HAR.N^C17 (expired),2017-03-13 00:00:00
+Leaver,Linear Tech,LLTC.OQ^C17 (expired),2017-03-13 00:00:00
+Leaver,Endo Intl,ENDP.OQ^H22 (expired),2017-03-02 00:00:00
+Joiner,Regency Center,REG.OQ ,2017-03-02 00:00:00
+Joiner,Cboe Glo Markets,CBOE.Z ,2017-03-01 00:00:00
+Leaver,Pitney Bowes,PBI.N ,2017-03-01 00:00:00
+Joiner,Incyte,INCY.OQ ,2017-02-28 00:00:00
+Leaver,Spectra Energy,SE.N^B17 (expired),2017-02-27 00:00:00
+Leaver,Bioverativ,BIVV.OQ^C18 (expired),2017-02-03 00:00:00
+Joiner,Bioverativ,BIVV.OQ^C18 (expired),2017-02-02 00:00:00
+Leaver,Varex Imaging,VREX.OQ ,2017-01-31 00:00:00
+Joiner,Varex Imaging,VREX.OQ ,2017-01-30 00:00:00
+Leaver,FMC Technologies,FTI.N^A17 (expired),2017-01-17 00:00:00
+Joiner,TechnipFMC,FTI.N ,2017-01-17 00:00:00
+Joiner,IDEXX Labs,IDXX.OQ ,2017-01-05 00:00:00
+Leaver,St Jude Med,STJ.N^A17 (expired),2017-01-05 00:00:00
+Leaver,Conduent,CNDT.OQ ,2017-01-04 00:00:00
+Joiner,Conduent,CNDT.OQ ,2017-01-03 00:00:00
+Leaver,Env Heal Hld,EVHC.N^L16 (expired),2016-12-02 00:00:00
+Joiner,Env Heal Hld,EVHC.N^L16 (expired),2016-12-02 00:00:00
+Joiner,Envision Hlthcr,EVHC.N^J18 (expired),2016-12-02 00:00:00
+Leaver,Legg Mason,LM.N^H20 (expired),2016-12-02 00:00:00
+Joiner,Mid-America Apt,MAA.N ,2016-12-02 00:00:00
+Leaver,O-I Glass,OI.N ,2016-12-02 00:00:00
+Leaver,Lamb Weston Hldg,LW.N ,2016-11-11 00:00:00
+Joiner,Lamb Weston Hldg,LW.N ,2016-11-10 00:00:00
+Leaver,Alcoa Corp,AA.N ,2016-11-02 00:00:00
+Leaver,Quality Care,QCP.N^G18 (expired),2016-11-02 00:00:00
+Leaver,Yum China Hldg,YUMC.N ,2016-11-02 00:00:00
+Leaver,Adient,ADNT.N ,2016-11-01 00:00:00
+Joiner,Alcoa Corp,AA.N ,2016-11-01 00:00:00
+Joiner,Quality Care,QCP.N^G18 (expired),2016-11-01 00:00:00
+Joiner,Yum China Hldg,YUMC.N ,2016-11-01 00:00:00
+Joiner,Adient,ADNT.N ,2016-10-31 00:00:00
+Leaver,AdvanSix,ASIX.N ,2016-10-04 00:00:00
+Leaver,Versum Materials,VSM.N^J19 (expired),2016-10-04 00:00:00
+Joiner,AdvanSix,ASIX.N ,2016-10-03 00:00:00
+Joiner,Coty,COTY.N ,2016-10-03 00:00:00
+Leaver,Diamond Offshore,DO.N^D20 (expired),2016-10-03 00:00:00
+Joiner,Versum Materials,VSM.N^J19 (expired),2016-10-03 00:00:00
+Joiner,Cooper,COO.OQ ,2016-09-23 00:00:00
+Leaver,Starwood Hotls,HOT.N^I16 (expired),2016-09-23 00:00:00
+Joiner,Charter Commns,CHTR.OQ ,2016-09-08 00:00:00
+Leaver,Dell Tech,DELL.N ,2016-09-08 00:00:00
+Leaver,EMC US,EMC.N^I16 (expired),2016-09-08 00:00:00
+Joiner,Dell Tech,DELL.N ,2016-09-07 00:00:00
+Leaver,Johnson Cntrl,JCI.N^I16 (expired),2016-09-06 00:00:00
+Joiner,Mettler-Toledo,MTD.N ,2016-09-06 00:00:00
+Leaver,Columbia Inc,CPGX.N^G16 (expired),2016-07-06 00:00:00
+Joiner,Fortive,FTV.N ,2016-07-05 00:00:00
+Joiner,Albemarle,ALB.N ,2016-07-01 00:00:00
+Joiner,Alliant Energy,LNT.OQ ,2016-07-01 00:00:00
+Leaver,Southern Gas,GAS.N^G16 (expired),2016-07-01 00:00:00
+Leaver,Teco Energy,TE.N^G16 (expired),2016-07-01 00:00:00
+Leaver,Cablevision syst,CVC.N^F16 (expired),2016-06-24 00:00:00
+Joiner,Fortune Brand,FBIN.N ,2016-06-24 00:00:00
+Leaver,Baxalta,BXLT.N^F16 (expired),2016-06-03 00:00:00
+Joiner,TransDigm Group,TDG.N ,2016-06-03 00:00:00
+Joiner,Arthur J. Gallag,AJG.N ,2016-05-31 00:00:00
+Leaver,Coca-Cola UK,CCEP.OQ ,2016-05-31 00:00:00
+Leaver,Airgas,ARG.N^E16 (expired),2016-05-23 00:00:00
+Joiner,LKQ,LKQ.OQ ,2016-05-23 00:00:00
+Joiner,Digital Realty,DLR.N ,2016-05-18 00:00:00
+Leaver,TWC,TWC.N^E16 (expired),2016-05-18 00:00:00
+Leaver,Ingevity,NGVT.N ,2016-05-17 00:00:00
+Leaver,ILG,IILGV.OQ^E16 (expired),2016-05-16 00:00:00
+Joiner,Ingevity,NGVT.N ,2016-05-16 00:00:00
+Joiner,Alaska Air Group,ALK.N ,2016-05-13 00:00:00
+Joiner,ILG,IILGV.OQ^E16 (expired),2016-05-13 00:00:00
+Leaver,Sandisk,SNDK.OQ^E16 (expired),2016-05-13 00:00:00
+Leaver,ADT Security,ADT.N^E16 (expired),2016-05-03 00:00:00
+Joiner,Acuity,AYI.N ,2016-05-03 00:00:00
+Leaver,GameStop,GME.N ,2016-04-25 00:00:00
+Joiner,Global Payments,GPN.N ,2016-04-25 00:00:00
+Leaver,Tenet Healthcare,THC.N ,2016-04-18 00:00:00
+Joiner,Ulta Beauty,ULTA.OQ ,2016-04-18 00:00:00
+Joiner,Under Armour,UA.N ,2016-04-08 00:00:00
+Leaver,Cameron Intl,CAM.N^D16 (expired),2016-04-04 00:00:00
+Joiner,Foot Locker,FL.N^I25 (expired),2016-04-04 00:00:00
+Joiner,Centene,CNC.N ,2016-03-30 00:00:00
+Joiner,Hologic,HOLX.OQ ,2016-03-30 00:00:00
+Leaver,Pepco Hldg,POM.N^C16 (expired),2016-03-30 00:00:00
+Leaver,Valaris,VAL.N^H20 (expired),2016-03-30 00:00:00
+Leaver,Keurig Green,GMCR.OQ^C16 (expired),2016-03-07 00:00:00
+Joiner,UDR,UDR.N ,2016-03-07 00:00:00
+Joiner,American Water,AWK.N ,2016-03-04 00:00:00
+Leaver,CNX Resources,CNX.N ,2016-03-04 00:00:00
+Joiner,Concho Resources,CXO.N^A21 (expired),2016-02-22 00:00:00
+Leaver,Plum Creek Timb,PCL.N^B16 (expired),2016-02-22 00:00:00
+Leaver,Broadco,BRCM.OQ^B16 (expired),2016-02-01 00:00:00
+Joiner,Citizns Fncl,CFG.N ,2016-02-01 00:00:00
+Joiner,Federal Rlty Inv,FRT.N ,2016-02-01 00:00:00
+Leaver,Precision Cast,PCP.N^B16 (expired),2016-02-01 00:00:00
+Leaver,Chubb NJ,CB.N^A16 (expired),2016-01-19 00:00:00
+Joiner,Extra Space,EXR.N ,2016-01-19 00:00:00
+Leaver,Fossil Group,FOSL.OQ ,2016-01-05 00:00:00
+Joiner,Willis Towers,WTW.OQ ,2016-01-05 00:00:00
+Leaver,Altera,ALTR.OQ^L15 (expired),2015-12-29 00:00:00
+Joiner,Church & Dwight,CHD.N ,2015-12-29 00:00:00
+Leaver,Comcast,CMCSK.OQ^L15 (expired),2015-12-14 00:00:00
+Leaver,DXC Tech,DXC.N ,2015-12-01 00:00:00
+Joiner,CSRA,CSRA.N^D18 (expired),2015-11-30 00:00:00
+Joiner,Illumina,ILMN.OQ ,2015-11-19 00:00:00
+Leaver,Sigma Aldrich,SIAL.OQ^K15 (expired),2015-11-19 00:00:00
+Leaver,Genworth Fincl,GNW.N ,2015-11-18 00:00:00
+Joiner,Synchrony Fincl,SYF.N ,2015-11-18 00:00:00
+Leaver,Four Corners,FCPT.N ,2015-11-11 00:00:00
+Joiner,Four Corners,FCPT.N ,2015-11-10 00:00:00
+Leaver,Hudson City Bcp,HCBK.OQ^K15 (expired),2015-11-03 00:00:00
+Joiner,HPE,HPE.N ,2015-11-02 00:00:00
+Leaver,Komatsu Mining,JOY.N^D17 (expired),2015-10-08 00:00:00
+Joiner,Verisk Analytics,VRSK.OQ ,2015-10-08 00:00:00
+Joiner,Comcast,CMCSK.OQ^L15 (expired),2015-09-21 00:00:00
+Joiner,News Corp,NWS.OQ ,2015-09-21 00:00:00
+Joiner,Tfcf,TFCF.OQ^C19 (expired),2015-09-21 00:00:00
+Leaver,Hospira,HSP.N^I15 (expired),2015-09-03 00:00:00
+Joiner,United Arlns,UAL.OQ ,2015-09-03 00:00:00
+Joiner,Activision,ATVI.OQ^J23 (expired),2015-08-31 00:00:00
+Leaver,Pall,PLL.N^H15 (expired),2015-08-31 00:00:00
+Leaver,DIRCTV,DTV.OQ^G15 (expired),2015-07-29 00:00:00
+Joiner,Signet,SIG.N ,2015-07-29 00:00:00
+Leaver,Noble Corp,NE.N^H20 (expired),2015-07-20 00:00:00
+Joiner,PayPal Hldg,PYPL.OQ ,2015-07-20 00:00:00
+Joiner,Advance Auto,AAP.N ,2015-07-09 00:00:00
+Leaver,Family Dlr,FDO.N^G15 (expired),2015-07-07 00:00:00
+Leaver,Kraft Foods Grp,KRFT.OQ^G15 (expired),2015-07-06 00:00:00
+Joiner,Kraft Heinz,KHC.OQ ,2015-07-06 00:00:00
+Leaver,ATI,ATI.N ,2015-07-02 00:00:00
+Joiner,Columbia Inc,CPGX.N^G16 (expired),2015-07-02 00:00:00
+Joiner,WestRock Co,WRK.N^G24 (expired),2015-07-02 00:00:00
+Leaver,Westrock MWV,MWV.N^G15 (expired),2015-07-02 00:00:00
+Joiner,Baxalta,BXLT.N^F16 (expired),2015-07-01 00:00:00
+Joiner,JB Hunt Trans,JBHT.OQ ,2015-07-01 00:00:00
+Leaver,QEP Resources,QEP.N^C21 (expired),2015-07-01 00:00:00
+Leaver,Wec Acquisition,TEG.N^F15 (expired),2015-07-01 00:00:00
+Leaver,Lorillard,LO.N^F15 (expired),2015-06-12 00:00:00
+Joiner,Qorvo,QRVO.OQ ,2015-06-12 00:00:00
+Joiner,Realty Income,O.N ,2015-04-07 00:00:00
+Leaver,Windstream Hldg,WIN.OQ^C19 (expired),2015-04-07 00:00:00
+Leaver,Allerg,AGN.N^C15 (expired),2015-03-23 00:00:00
+Joiner,American Airline,AAL.OQ ,2015-03-23 00:00:00
+Leaver,Avon Prdcts,AVP.N^A20 (expired),2015-03-23 00:00:00
+Leaver,Denbury,DNR.N^G20 (expired),2015-03-23 00:00:00
+Joiner,Equinix,EQIX.OQ ,2015-03-23 00:00:00
+Joiner,Hanesbrands,HBI.N^L25 (expired),2015-03-23 00:00:00
+Leaver,Nabors Inds,NBR.N ,2015-03-23 00:00:00
+Joiner,SL Green Realty,SLG.N ,2015-03-23 00:00:00
+Leaver,Carefusion,CFN.N^C15 (expired),2015-03-18 00:00:00
+Joiner,Henry Schein,HSIC.OQ ,2015-03-18 00:00:00
+Leaver,PetSmart,PETM.OQ^C15 (expired),2015-03-12 00:00:00
+Joiner,Skyworks Solutns,SWKS.OQ ,2015-03-12 00:00:00
+Leaver,Covidien,COV.N^A15 (expired),2015-01-27 00:00:00
+Joiner,Endo Intl,ENDP.OQ^H22 (expired),2015-01-27 00:00:00
+Joiner,HCA Healthcare,HCA.N ,2015-01-27 00:00:00
+Leaver,Safeway US,SWY.N^A15 (expired),2015-01-27 00:00:00
+Leaver,Amcr,AMCR.N ,2014-12-05 00:00:00
+Joiner,Royal Carib Crus,RCL.N ,2014-12-05 00:00:00
+Leaver,Jabil,JBL.N ,2014-11-05 00:00:00
+Joiner,Level 3 Parent,LVLT.N^K17 (expired),2014-11-05 00:00:00
+Leaver,Graham Holdings,GHC.N ,2014-09-22 00:00:00
+Leaver,Peabody Energy,BTU.N^D16 (expired),2014-09-22 00:00:00
+Joiner,United Rentals,URI.N ,2014-09-22 00:00:00
+Joiner,Universal Health,UHS.N ,2014-09-22 00:00:00
+Joiner,Keenova,MNK.N^J20 (expired),2014-08-19 00:00:00
+Leaver,Rowan,RDC.N^D19 (expired),2014-08-19 00:00:00
+Joiner,Warner Bros Dis,DISCK.OQ^D22 (expired),2014-08-07 00:00:00
+Joiner,Martin Mari Mat,MLM.N ,2014-07-02 00:00:00
+Leaver,U. S. Steel,X.N^F25 (expired),2014-07-02 00:00:00
+Joiner,Affiliated Mngrs,AMG.N ,2014-07-01 00:00:00
+Leaver,Forest Labs,FRX.N^G14 (expired),2014-07-01 00:00:00
+Joiner,Coterra,XEC.N^J21 (expired),2014-06-23 00:00:00
+Leaver,IGT,IGT.N^D15 (expired),2014-06-19 00:00:00
+Joiner,Broadcom,AVGO.OQ ,2014-05-08 00:00:00
+Leaver,LSI,LSI.OQ^E14 (expired),2014-05-08 00:00:00
+Joiner,Navient,NAVI.OQ ,2014-05-01 00:00:00
+Leaver,SLM,SLM.OQ ,2014-05-01 00:00:00
+Leaver,Suntory Global,BEAM.N^E14 (expired),2014-05-01 00:00:00
+Joiner,Under Armour,UAA.N ,2014-05-01 00:00:00
+Joiner,Alphabet,GOOG.OQ ,2014-04-03 00:00:00
+Leaver,Cleveland-Cliffs,CLF.N ,2014-04-02 00:00:00
+Joiner,Essex Prpty Tr,ESS.N ,2014-04-02 00:00:00
+Joiner,Keurig Green,GMCR.OQ^C16 (expired),2014-03-24 00:00:00
+Leaver,WPX Energy,WPX.N^A21 (expired),2014-03-24 00:00:00
+Leaver,Life Tech Corp,LIFE.OQ^B14 (expired),2014-01-24 00:00:00
+Joiner,Tractor Supply,TSCO.OQ ,2014-01-24 00:00:00
+Leaver,Abercrombie,ANF.N ,2013-12-23 00:00:00
+Joiner,Bread Fincl Hldg,BFH.N ,2013-12-23 00:00:00
+Joiner,Meta Platforms,META.OQ ,2013-12-23 00:00:00
+Joiner,Mohawk Inds,MHK.N ,2013-12-23 00:00:00
+Leaver,Teradyne,TER.OQ ,2013-12-23 00:00:00
+Leaver,Viavi Solutions,VIAV.OQ ,2013-12-23 00:00:00
+Joiner,GCP Retail,GGP.N^H18 (expired),2013-12-10 00:00:00
+Leaver,Molex,MOLX.OQ^L13 (expired),2013-12-10 00:00:00
+Joiner,Allegion,ALLE.N ,2013-12-02 00:00:00
+Leaver,Old Copper Co,JCP.N^E20 (expired),2013-12-02 00:00:00
+Joiner,Capri Holdings,CPRI.N ,2013-11-13 00:00:00
+Leaver,NYSE Euronext,NYX.N^K13 (expired),2013-11-13 00:00:00
+Leaver,Dell,DELL.OQ^J13 (expired),2013-10-29 00:00:00
+Joiner,Transocea,RIG.N ,2013-10-29 00:00:00
+Leaver,AMD,AMD.OQ ,2013-09-23 00:00:00
+Joiner,Ametek,AME.N ,2013-09-23 00:00:00
+Leaver,Leidos Holdings,LDOS.N ,2013-09-23 00:00:00
+Joiner,Vertex Pharms,VRTX.OQ ,2013-09-23 00:00:00
+Leaver,BMC Software,BMC.OQ^I13 (expired),2013-09-11 00:00:00
+Joiner,Delta Air,DAL.N ,2013-09-11 00:00:00
+Joiner,Nielsen Holdings,NLSN.N^J22 (expired),2013-07-09 00:00:00
+Leaver,Sprint Commns DE,S.N^G13 (expired),2013-07-09 00:00:00
+Leaver,Apollo Edu Grp,APOL.OQ^B17 (expired),2013-07-01 00:00:00
+Joiner,News Corp,NWSA.OQ ,2013-07-01 00:00:00
+Leaver,Frst Horizon,FHN.N ,2013-06-24 00:00:00
+Joiner,Zoetis,ZTS.N ,2013-06-24 00:00:00
+Joiner,GM,GM.N ,2013-06-07 00:00:00
+Leaver,Kraft Heinz Food,HNZ.N^F13 (expired),2013-06-07 00:00:00
+Leaver,Dean Foods,DF.N^K19 (expired),2013-05-24 00:00:00
+Joiner,KC Southern,KSU.N^L21 (expired),2013-05-24 00:00:00
+Leaver,Coventry Health,CVH.N^E13 (expired),2013-05-09 00:00:00
+Joiner,Macerich,MAC.N ,2013-05-09 00:00:00
+Joiner,Regeneron Pharms,REGN.OQ ,2013-05-01 00:00:00
+Leaver,T-Mobile US,TMUS.OQ ,2013-05-01 00:00:00
+Leaver,Former Bl Stores,BIG.N^I24 (expired),2013-02-14 00:00:00
+Joiner,PVH,PVH.N ,2013-02-14 00:00:00
+Joiner,AbbVie,ABBV.N ,2013-01-02 00:00:00
+Leaver,Federated Hermes,FHI.N ,2013-01-02 00:00:00
+Joiner,Aptiv,APTV.N ,2012-12-24 00:00:00
+Leaver,Titanium Metals,TIE.N^A13 (expired),2012-12-24 00:00:00
+Joiner,Garmin,GRMN.N ,2012-12-12 00:00:00
+Leaver,RR Donnelley,RRD.N^B22 (expired),2012-12-12 00:00:00
+Leaver,Cooper Inds,CBE.N^L12 (expired),2012-12-03 00:00:00
+Joiner,Dollar General,DG.N ,2012-12-03 00:00:00
+Leaver,ETC Sunoco Hldg,SUN.N^J12 (expired),2012-10-05 00:00:00
+Joiner,PetSmart,PETM.OQ^C15 (expired),2012-10-05 00:00:00
+Leaver,Alpha Natural,ANR.N^G15 (expired),2012-10-02 00:00:00
+Joiner,Kraft Foods Grp,KRFT.OQ^G15 (expired),2012-10-02 00:00:00
+Joiner,ADT Security,ADT.N^E16 (expired),2012-10-01 00:00:00
+Leaver,Adtalem Glo Edu,ATGE.N ,2012-10-01 00:00:00
+Leaver,Lexmark Intl,LXK.N^K16 (expired),2012-10-01 00:00:00
+Joiner,Pentair,PNR.N ,2012-10-01 00:00:00
+Joiner,Lyondell,LYB.N ,2012-09-05 00:00:00
+Leaver,Sears,SHLD.OQ^J18 (expired),2012-09-05 00:00:00
+Leaver,Goodrich,GR.N^G12 (expired),2012-07-31 00:00:00
+Joiner,Valaris,VAL.N^H20 (expired),2012-07-31 00:00:00
+Leaver,Prgres Enrgy,PGN.N^G12 (expired),2012-07-02 00:00:00
+Joiner,Seagate,STX.OQ ,2012-07-02 00:00:00
+Leaver,Hillshire Brands,HSH.N^H14 (expired),2012-06-29 00:00:00
+Joiner,Monster Beverage,MNST.OQ ,2012-06-29 00:00:00
+Joiner,Lam Research,LRCX.OQ ,2012-06-05 00:00:00
+Leaver,Novellus Systems,NVLS.OQ^F12 (expired),2012-06-05 00:00:00
+Joiner,Alexion Pharmas,ALXN.OQ^G21 (expired),2012-05-25 00:00:00
+Leaver,El Paso,EP.N^E12 (expired),2012-05-25 00:00:00
+Joiner,Kinder Morgan DE,KMI.N ,2012-05-25 00:00:00
+Leaver,Motorola Mobilit,MMI.N^E12 (expired),2012-05-22 00:00:00
+Joiner,Phillips 66,PSX.N ,2012-05-02 00:00:00
+Leaver,Supervalu,SVU.N^J18 (expired),2012-05-01 00:00:00
+Joiner,Fossil Group,FOSL.OQ ,2012-04-04 00:00:00
+Leaver,Medco Health Sol,MHS.N^D12 (expired),2012-04-02 00:00:00
+Joiner,Crown Castle,CCI.N ,2012-03-14 00:00:00
+Leaver,Constell Energy,CEG.N^C12 (expired),2012-03-13 00:00:00
+Leaver,Compuware,CPWR.OQ^L14 (expired),2012-01-03 00:00:00
+Joiner,WPX Energy,WPX.N^A21 (expired),2012-01-03 00:00:00
+Leaver,Infinera Optical,TLAB.OQ^L13 (expired),2011-12-21 00:00:00
+Joiner,Tripadvisor,TRIP.OQ ,2011-12-21 00:00:00
+Joiner,Borgwarner,BWA.N ,2011-12-19 00:00:00
+Leaver,Cleveland-Clif,AKS.N^C20 (expired),2011-12-19 00:00:00
+Joiner,Dollar Tree,DLTR.OQ ,2011-12-19 00:00:00
+Leaver,Monster Wrldwd,MWW.N^K16 (expired),2011-12-19 00:00:00
+Joiner,Perrigo Company,PRGO.N ,2011-12-19 00:00:00
+Leaver,Sunedison Inc,SUNE.N^D16 (expired),2011-12-19 00:00:00
+Joiner,Southern Gas,GAS.N^G16 (expired),2011-12-13 00:00:00
+Leaver,Nicor,GAS.N^L11 (expired),2011-12-12 00:00:00
+Joiner,Cooper Inds,CBE.N^L12 (expired),2011-11-23 00:00:00
+Leaver,Janus US Hldg,JNS.N^E17 (expired),2011-11-23 00:00:00
+Leaver,ITT,ITT.N ,2011-11-01 00:00:00
+Joiner,Xylm,XYL.N ,2011-11-01 00:00:00
+Leaver,Cephalon,CEPH.OQ^J11 (expired),2011-10-17 00:00:00
+Joiner,TE Connectity,TEL.N ,2011-10-17 00:00:00
+Joiner,Mosaic,MOS.N ,2011-09-26 00:00:00
+Leaver,Natl Semiconduct,NSM.N^I11 (expired),2011-09-26 00:00:00
+Joiner,Accenture,ACN.N ,2011-07-06 00:00:00
+Leaver,Marshall Ilsley,MI.N^G11 (expired),2011-07-06 00:00:00
+Joiner,Marathon Ptrlum,MPC.N ,2011-07-01 00:00:00
+Leaver,RS Legacy,RSH.N^B15 (expired),2011-07-01 00:00:00
+Leaver,Prologis MD,PLD.N^F11 (expired),2011-06-03 00:00:00
+Joiner,Prologis MD,PLD.N ,2011-06-03 00:00:00
+Leaver,Alpha Appalachia,MEE.N^F11 (expired),2011-06-02 00:00:00
+Joiner,Alpha Natural,ANR.N^G15 (expired),2011-06-02 00:00:00
+Joiner,Chipotle,CMG.N ,2011-04-28 00:00:00
+Leaver,Micro Focus,NOVL.OQ^D11 (expired),2011-04-28 00:00:00
+Joiner,BlackRock,BLK.N ,2011-04-04 00:00:00
+Leaver,Genzyme,GENZ.OQ^D11 (expired),2011-04-04 00:00:00
+Joiner,Edwards Lifesci,EW.N ,2011-04-01 00:00:00
+Leaver,Qwest Comms Intl,Q.N^D11 (expired),2011-04-01 00:00:00
+Joiner,Covidien,COV.N^A15 (expired),2011-03-01 00:00:00
+Leaver,McAfee US,MFE.N^C11 (expired),2011-03-01 00:00:00
+Leaver,Allegheny Enrgy,AYE.N^B11 (expired),2011-02-28 00:00:00
+Joiner,Komatsu Mining,JOY.N^D17 (expired),2011-02-28 00:00:00
+Joiner,Noble Corp,NE.N^H20 (expired),2011-01-18 00:00:00
+Leaver,QLogic,QLGC.OQ^H16 (expired),2011-01-18 00:00:00
+Leaver,Hawkeye Acqsn,MDP.N^L21 (expired),2011-01-04 00:00:00
+Joiner,Motorola Mobilit,MMI.N^E12 (expired),2011-01-04 00:00:00
+Joiner,Cablevision syst,CVC.N^F16 (expired),2010-12-20 00:00:00
+Leaver,Eastman Kodak,EK.N^A12 (expired),2010-12-20 00:00:00
+Joiner,F5,FFIV.OQ ,2010-12-20 00:00:00
+Leaver,King Pharm,KG.N^C11 (expired),2010-12-20 00:00:00
+Joiner,Netflix,NFLX.OQ ,2010-12-20 00:00:00
+Leaver,New York Times,NYT.N ,2010-12-20 00:00:00
+Leaver,ODP,ODP.OQ^L25 (expired),2010-12-20 00:00:00
+Joiner,Ovintiv Exp,NFX.N^B19 (expired),2010-12-20 00:00:00
+Leaver,Pactiv,PTV.N^K10 (expired),2010-11-17 00:00:00
+Joiner,Trane Tech,TT.N ,2010-11-17 00:00:00
+Joiner,Johnson cntrls,JCI.N ,2010-08-27 00:00:00
+Leaver,Smith Intl,SII.N^H10 (expired),2010-08-27 00:00:00
+Joiner,Chubb Ltd CH,CB.N ,2010-07-15 00:00:00
+Leaver,EMD Millipore,MIL.N^G10 (expired),2010-07-15 00:00:00
+Leaver,Enbridge EOG,STR.N^I16 (expired),2010-07-01 00:00:00
+Joiner,QEP Resources,QEP.N^C21 (expired),2010-07-01 00:00:00
+Joiner,Carmax,KMX.N ,2010-06-28 00:00:00
+Leaver,XTO Energy,XTO.N^F10 (expired),2010-06-28 00:00:00
+Leaver,BJ Serv,BJS.N^D10 (expired),2010-04-30 00:00:00
+Joiner,Cerner,CERN.OQ^F22 (expired),2010-04-30 00:00:00
+Leaver,Black & Decker,BDK.N^C10 (expired),2010-03-15 00:00:00
+Joiner,ONEOK,OKE.N ,2010-03-15 00:00:00
+Joiner,Helmerich,HP.N ,2010-03-01 00:00:00
+Leaver,Iqvia,RX.N^C10 (expired),2010-03-01 00:00:00
+Leaver,Pepsi Bottling,PBG.N^C10 (expired),2010-03-01 00:00:00
+Joiner,Warner Bros Dis,WBD.OQ ,2010-03-01 00:00:00
+Joiner,Berkshire,BRKb.N ,2010-02-15 00:00:00
+Leaver,Burlington Nrth,BNI.N^B10 (expired),2010-02-15 00:00:00
+Leaver,Affiliated Comp,ACS.N^B10 (expired),2010-02-08 00:00:00
+Joiner,Urban Outfitters,URBN.OQ ,2010-02-08 00:00:00
+Joiner,NRG Energy,NRG.N ,2010-01-29 00:00:00
+Leaver,Oracle America,JAVA.OQ^B10 (expired),2010-01-29 00:00:00
+Joiner,Roper Tech,ROP.OQ ,2009-12-23 00:00:00
+Leaver,Valaris,VAL.N^H20 (expired),2009-12-23 00:00:00
+Leaver,Ciena,CIEN.N ,2009-12-21 00:00:00
+Joiner,Cleveland-Cliffs,CLF.N ,2009-12-21 00:00:00
+Leaver,Convergys,CVG.N^J18 (expired),2009-12-21 00:00:00
+Leaver,Dynegy,DYN.N^G12 (expired),2009-12-21 00:00:00
+Leaver,KB Home,KBH.N ,2009-12-21 00:00:00
+Joiner,Leidos Holdings,LDOS.N ,2009-12-21 00:00:00
+Leaver,MBIA,MBI.N ,2009-12-21 00:00:00
+Joiner,Mead Johnson,MJN.N^F17 (expired),2009-12-21 00:00:00
+Joiner,Ross Stores,ROST.OQ ,2009-12-21 00:00:00
+Joiner,Visa,V.N ,2009-12-21 00:00:00
+Joiner,Booking Hldg,BKNG.OQ ,2009-11-06 00:00:00
+Leaver,Schering-Plough,SGP.N^K09 (expired),2009-11-04 00:00:00
+Joiner,First Solar,FSLR.OQ ,2009-10-16 00:00:00
+Leaver,Wyeth,WYE.N^J09 (expired),2009-10-16 00:00:00
+Joiner,Airgas,ARG.N^E16 (expired),2009-09-09 00:00:00
+Leaver,Cooper Inds,CBE.N^L12 (expired),2009-09-09 00:00:00
+Joiner,Carefusion,CFN.N^C15 (expired),2009-09-01 00:00:00
+Leaver,Manitowoc Co,MTW.N ,2009-09-01 00:00:00
+Leaver,Centex,CTX.N^H09 (expired),2009-08-19 00:00:00
+Joiner,FMC,FMC.N ,2009-08-19 00:00:00
+Leaver,First Citizn Bnk,CIT.N^K09 (expired),2009-07-27 00:00:00
+Joiner,Red Hat,RHT.N^G19 (expired),2009-07-27 00:00:00
+Leaver,Embarq,EQ.N^G09 (expired),2009-07-01 00:00:00
+Joiner,Quanta Services,PWR.N ,2009-07-01 00:00:00
+Leaver,Trane Tech,TT.N ,2009-07-01 00:00:00
+Joiner,Western Digital,WDC.OQ ,2009-07-01 00:00:00
+Joiner,T-Mobile US,TMUS.OQ ,2009-06-30 00:00:00
+Leaver,TE Connectity,TEL.N ,2009-06-26 00:00:00
+Joiner,Adtalem Glo Edu,ATGE.N ,2009-06-09 00:00:00
+Leaver,Covidien,COV.N^A15 (expired),2009-06-05 00:00:00
+Joiner,FMC Technologies,FTI.N^A17 (expired),2009-06-05 00:00:00
+Leaver,Motors GUC Trust,GM.N^F09 (expired),2009-06-03 00:00:00
+Joiner,Denbury,DNR.N^G20 (expired),2009-04-02 00:00:00
+Leaver,Rohm Haas,ROH.N^D09 (expired),2009-04-02 00:00:00
+Leaver,Site Centers,SITC.N ,2009-03-30 00:00:00
+Joiner,TWC,TWC.N^E16 (expired),2009-03-30 00:00:00
+Leaver,Noble Corp,NE.N^H20 (expired),2009-03-27 00:00:00
+Joiner,OReilly Auto,ORLY.OQ ,2009-03-27 00:00:00
+Joiner,Eversource,ES.N ,2009-03-17 00:00:00
+Leaver,Johnson cntrls,JCI.N ,2009-03-17 00:00:00
+Leaver,Acas US,ACAS.OQ^A17 (expired),2009-03-04 00:00:00
+Joiner,Hormel Foods,HRL.N ,2009-03-04 00:00:00
+Leaver,Jones Group,JNY.N^D14 (expired),2009-03-04 00:00:00
+Joiner,Ventas,VTR.N ,2009-03-04 00:00:00
+Joiner,Diamond Offshore,DO.N^D20 (expired),2009-02-26 00:00:00
+Leaver,Weatherford,WFT.N^E19 (expired),2009-02-26 00:00:00
+Leaver,Santander Hldg,SOV.N^A09 (expired),2009-01-30 00:00:00
+Joiner,Welltower,WELL.N ,2009-01-30 00:00:00
+Joiner,Iron Mountain,IRM.N ,2009-01-06 00:00:00
+Leaver,UST DE,UST.N^A09 (expired),2009-01-06 00:00:00
+Joiner,FLIR System,FLIR.OQ^E21 (expired),2009-01-02 00:00:00
+Leaver,Merrill Lyn,MER.N^A09 (expired),2009-01-02 00:00:00
+Leaver,National City,NCC.N^A09 (expired),2009-01-02 00:00:00
+Joiner,O-I Glass,OI.N ,2009-01-02 00:00:00
+Joiner,SCANA,SCG.N^A19 (expired),2009-01-02 00:00:00
+Leaver,Wachovia Corp,WB.N^A09 (expired),2009-01-02 00:00:00
+Leaver,Barr Pharm,BRL.N^L08 (expired),2008-12-23 00:00:00
+Joiner,McAfee US,MFE.N^C11 (expired),2008-12-23 00:00:00
+Joiner,EQT Corp,EQT.N ,2008-12-19 00:00:00
+Leaver,Transocea,RIG.N ,2008-12-19 00:00:00
+Leaver,Allied Waste Ind,AW.N^L08 (expired),2008-12-05 00:00:00
+Joiner,Republic Servs,RSG.N ,2008-12-05 00:00:00
+Joiner,Dun & Bradstreet,DNB.N^B19 (expired),2008-12-02 00:00:00
+Leaver,Kate Spade & Co,KATE.N^G17 (expired),2008-12-02 00:00:00
+Leaver,Applied Biosyst,ABI.N^K08 (expired),2008-11-24 00:00:00
+Joiner,Life Tech Corp,LIFE.OQ^B14 (expired),2008-11-24 00:00:00
+Leaver,Anheuser-Busch,BUD.N^K08 (expired),2008-11-19 00:00:00
+Joiner,Stericycle,SRCL.OQ^K24 (expired),2008-11-19 00:00:00
+Joiner,Cephalon,CEPH.OQ^J11 (expired),2008-11-17 00:00:00
+Leaver,Ashland,ASH.N ,2008-11-14 00:00:00
+Joiner,Dentsply Sirona,XRAY.OQ ,2008-11-14 00:00:00
+Leaver,Hercules,HPC.N^K08 (expired),2008-11-14 00:00:00
+Joiner,Wynn Resorts,WYNN.OQ ,2008-11-14 00:00:00
+Leaver,GCP Retail,GGP.N^D09 (expired),2008-11-13 00:00:00
+Joiner,Peoples Uni,PBCT.OQ^D22 (expired),2008-11-13 00:00:00
+Leaver,Unisys,UIS.N ,2008-11-11 00:00:00
+Joiner,J M Smucker,SJM.N ,2008-11-06 00:00:00
+Leaver,Terex,TEX.N ,2008-11-06 00:00:00
+Leaver,MGIC Investment,MTG.N ,2008-10-31 00:00:00
+Joiner,WEC Energy Group,WEC.N ,2008-10-31 00:00:00
+Leaver,Dillard,DDS.N ,2008-10-22 00:00:00
+Joiner,Nasdaq,NDAQ.OQ ,2008-10-22 00:00:00
+Joiner,Keurig Dr Pepper,KDP.OQ ,2008-10-07 00:00:00
+Leaver,WM Wrigley,WWY.N^J08 (expired),2008-10-07 00:00:00
+Joiner,Flowserve,FLS.N ,2008-10-02 00:00:00
+Joiner,Amphenol,APH.N ,2008-09-30 00:00:00
+Leaver,Wendys Intl,WEN.N^I08 (expired),2008-09-30 00:00:00
+Leaver,WMI Holdings,WM.N^I08 (expired),2008-09-29 00:00:00
+Joiner,Pioneer Natl Rsc,PXD.N^E24 (expired),2008-09-24 00:00:00
+Leaver,Safeco,SAF.N^I08 (expired),2008-09-23 00:00:00
+Joiner,L3harris Tech,LHX.N ,2008-09-22 00:00:00
+Leaver,Lehman Bros Hldg,LEH.N^I08 (expired),2008-09-17 00:00:00
+Joiner,Fastenal,FAST.OQ ,2008-09-15 00:00:00
+Joiner,Salesforce,CRM.N ,2008-09-15 00:00:00
+Leaver,Fannie Mae,FNM.N^G10 (expired),2008-09-11 00:00:00
+Leaver,Freddie Mac,FRE.N^G10 (expired),2008-09-11 00:00:00
+Joiner,CF Inds,CF.N ,2008-08-27 00:00:00
+Leaver,Peraton Entp,EDS.N^H08 (expired),2008-08-27 00:00:00
+Leaver,IAC,IAC.OQ ,2008-08-21 00:00:00
+Joiner,Invesco,IVZ.N ,2008-08-21 00:00:00
+Joiner,DaVita,DVA.N ,2008-07-31 00:00:00
+Leaver,iHeartCommns,CCU.N^G08 (expired),2008-07-31 00:00:00
+Leaver,Chubb Ltd CH,CB.N ,2008-07-18 00:00:00
+Joiner,Mastercard,MA.N ,2008-07-18 00:00:00
+Joiner,Cleveland-Clif,AKS.N^C20 (expired),2008-07-01 00:00:00
+Leaver,Countrywide Fncl,CFC.N^G08 (expired),2008-07-01 00:00:00
+Leaver,E W Scripps,SSP.OQ ,2008-07-01 00:00:00
+Joiner,Scripps Networks,SNI.OQ^C18 (expired),2008-07-01 00:00:00
+Joiner,Alpha Appalachia,MEE.N^F11 (expired),2008-06-23 00:00:00
+Leaver,Brunswick Corp,BC.N ,2008-06-23 00:00:00
+Joiner,Coterra Energy,CTRA.N ,2008-06-23 00:00:00
+Leaver,OfficeMax,OMX.N^K13 (expired),2008-06-23 00:00:00
+Joiner,Lorillard,LO.N^F15 (expired),2008-06-11 00:00:00
+Leaver,Octave Specialty,ABK.N^K10 (expired),2008-06-11 00:00:00
+Joiner,Swestn Energy,SWN.N^J24 (expired),2008-06-06 00:00:00
+Leaver,Trane,TT.N^F08 (expired),2008-06-06 00:00:00
+Leaver,Bear Stearns Cos,BSC.N^F08 (expired),2008-06-02 00:00:00
+Joiner,Intuitive,ISRG.OQ ,2008-06-02 00:00:00
+Leaver,Circuit City,CC.N^K08 (expired),2008-03-31 00:00:00
+Leaver,Commerce Bancorp,CBH.N^D08 (expired),2008-03-31 00:00:00
+Joiner,Healthpeak Pr,DOC.N ,2008-03-31 00:00:00
+Joiner,Philip Morris,PM.N ,2008-03-31 00:00:00
+Joiner,Cameron Intl,CAM.N^D16 (expired),2008-01-29 00:00:00
+Leaver,HARRAH S,HET.N^A08 (expired),2008-01-29 00:00:00
+Leaver,Synovus Fin,SNV.N^A26 (expired),2008-01-02 00:00:00
+Joiner,TSYS,TSS.N^I19 (expired),2008-01-02 00:00:00
+Joiner,Graham Holdings,GHC.N ,2007-12-31 00:00:00
+Leaver,Temple-Inland,TIN.N^B12 (expired),2007-12-31 00:00:00
+Joiner,Range Resource,RRC.N ,2007-12-21 00:00:00
+Leaver,Tribune Media,TRB.N^L07 (expired),2007-12-21 00:00:00
+Leaver,Dow Jones & Co,DJ.N^L07 (expired),2007-12-14 00:00:00
+Joiner,GameStop,GME.N ,2007-12-14 00:00:00
+Leaver,Alltel,AT.N^K07 (expired),2007-11-19 00:00:00
+Joiner,American Tower,AMT.N ,2007-11-19 00:00:00
+Joiner,Manitowoc Co,MTW.N ,2007-11-16 00:00:00
+Leaver,Tektronix,TEK.N^K07 (expired),2007-11-16 00:00:00
+Leaver,Manor Care,HCR.N^L07 (expired),2007-11-09 00:00:00
+Joiner,Pepco Hldg,POM.N^C16 (expired),2007-11-09 00:00:00
+Leaver,Bausch & Lomb,BOL.N^J07 (expired),2007-10-29 00:00:00
+Joiner,Titanium Metals,TIE.N^A13 (expired),2007-10-29 00:00:00
+Leaver,Avaya,AV.N^J07 (expired),2007-10-26 00:00:00
+Joiner,Jacobs Solutions,J.N ,2007-10-26 00:00:00
+Joiner,NYSE Euronext,NYX.N^K13 (expired),2007-10-25 00:00:00
+Leaver,Park Hotels,HLT.N^J07 (expired),2007-10-25 00:00:00
+Leaver,Energy Future Hd,TXU.N^J07 (expired),2007-10-10 00:00:00
+Joiner,Expeditors,EXPD.N ,2007-10-10 00:00:00
+Leaver,Archstone Smith,ASN.N^J07 (expired),2007-10-08 00:00:00
+Joiner,Noble Energy,NBL.OQ^J20 (expired),2007-10-08 00:00:00
+Leaver,Solectron,SLR.N^J07 (expired),2007-10-02 00:00:00
+Joiner,expedia group,EXPE.OQ ,2007-10-02 00:00:00
+Leaver,NCR Voyix,VYX.N ,2007-10-01 00:00:00
+Joiner,Teradata,TDC.N ,2007-10-01 00:00:00
+Joiner,Andeavor US,ANDV.N^J18 (expired),2007-09-27 00:00:00
+Leaver,Maxim Integrated,MXIM.OQ^J07 (expired),2007-09-27 00:00:00
+Joiner,Interconti Exc,ICE.N ,2007-09-26 00:00:00
+Leaver,First Data,FDC.N^I07 (expired),2007-09-25 00:00:00
+Leaver,BBVA USA TX,CBSS.OQ^I07 (expired),2007-09-07 00:00:00
+Joiner,Microchip Tech,MCHP.OQ ,2007-09-07 00:00:00
+Joiner,Jefferies Fincl,JEF.N ,2007-08-27 00:00:00
+Leaver,Keyspan,KSE.N^H07 (expired),2007-08-27 00:00:00
+Joiner,Akamai Tech,AKAM.OQ ,2007-07-12 00:00:00
+Leaver,Biomet,BMET.OQ^J07 (expired),2007-07-12 00:00:00
+Joiner,Acas US,ACAS.OQ^A17 (expired),2007-07-09 00:00:00
+Leaver,Dollar General,DG.N^G07 (expired),2007-07-09 00:00:00
+Leaver,CommScope (US),ADCT.OQ^L10 (expired),2007-07-02 00:00:00
+Joiner,Covidien,COV.N^A15 (expired),2007-07-02 00:00:00
+Joiner,Discover Fincl,DFS.N^E25 (expired),2007-07-02 00:00:00
+Joiner,GCP Retail,GGP.N^D09 (expired),2007-07-02 00:00:00
+Leaver,Johnson cntrls,JCI.N ,2007-07-02 00:00:00
+Joiner,Johnson cntrls,JCI.N ,2007-07-02 00:00:00
+Leaver,Mellon Financial,MEL.N^G07 (expired),2007-07-02 00:00:00
+Leaver,Microchip Strg,PMCS.OQ^A16 (expired),2007-07-02 00:00:00
+Leaver,Sanmina,SANM.OQ ,2007-07-02 00:00:00
+Joiner,TE Connectity,TEL.N ,2007-07-02 00:00:00
+Leaver,Medimmune LLC,MEDI.OQ^F07 (expired),2007-06-01 00:00:00
+Joiner,Precision Cast,PCP.N^B16 (expired),2007-06-01 00:00:00
+Leaver,Kinder Kansas,KMI.N^E07 (expired),2007-05-31 00:00:00
+Joiner,Sunedison Inc,SUNE.N^D16 (expired),2007-05-30 00:00:00
+Leaver,Anywhere Real,H.N^D07 (expired),2007-04-10 00:00:00
+Joiner,Assurant,AIZ.N ,2007-04-10 00:00:00
+Joiner,Mondelez Intl,MDLZ.OQ ,2007-04-02 00:00:00
+Leaver,Sabre Hldgs,TSG.N^D07 (expired),2007-04-02 00:00:00
+Joiner,Abercrombie,ANF.N ,2007-03-29 00:00:00
+Leaver,Univision Comm,UVN.N^C07 (expired),2007-03-29 00:00:00
+Joiner,Site Centers,SITC.N ,2007-03-23 00:00:00
+Leaver,Caremark Rx,CMX.N^C07 (expired),2007-03-22 00:00:00
+Leaver,Freeport-Mc,PD.N^C07 (expired),2007-03-20 00:00:00
+Joiner,Host Hotels,HST.OQ ,2007-03-20 00:00:00
+Joiner,CH Robinson,CHRW.OQ ,2007-03-02 00:00:00
+Leaver,Health Mgmt,HMA.N^A14 (expired),2007-03-02 00:00:00
+Leaver,Peoples US IL,PGL.N^B07 (expired),2007-02-22 00:00:00
+Joiner,Wec Acquisition,TEG.N^F15 (expired),2007-02-22 00:00:00
+Joiner,Hudson City Bcp,HCBK.OQ^K15 (expired),2007-02-15 00:00:00
+Leaver,SE IT,APCC.OQ^B07 (expired),2007-02-15 00:00:00
+Leaver,Equity Office,EOP.N^B07 (expired),2007-02-12 00:00:00
+Joiner,Varian Med Syst,VAR.N^D21 (expired),2007-02-12 00:00:00
+Joiner,Ralph Lauren,RL.N ,2007-02-02 00:00:00
+Leaver,Comverse Tech,CMVT.OQ^B07 (expired),2007-02-01 00:00:00
+Joiner,Avalonbay US,AVB.N ,2007-01-10 00:00:00
+Leaver,Symbol Tech,SBL.N^A07 (expired),2007-01-10 00:00:00
+Joiner,Valaris,VAL.N^H20 (expired),2007-01-04 00:00:00
+Leaver,Bellsouth US,BLS.N^A07 (expired),2007-01-03 00:00:00
+Leaver,PTC,PTC.OQ ,2007-01-03 00:00:00
+Joiner,Spectra Energy,SE.N^B17 (expired),2007-01-03 00:00:00
+Leaver,Navistar Intl,NAV.N^B07 (expired),2006-12-20 00:00:00
+Joiner,Terex,TEX.N ,2006-12-20 00:00:00
+Joiner,DIRCTV,DTV.OQ^G15 (expired),2006-12-04 00:00:00
+Leaver,Nxp USA,FSLb.N^L06 (expired),2006-12-04 00:00:00
+Joiner,Enbridge EOG,STR.N^I16 (expired),2006-12-01 00:00:00
+Joiner,IAC,IAC.OQ ,2006-12-01 00:00:00
+Leaver,Nokia of America,LU.N^L06 (expired),2006-12-01 00:00:00
+Leaver,North Fork Banc,NFB.N^L06 (expired),2006-12-01 00:00:00
+Leaver,HCA,HCA.N^K06 (expired),2006-11-20 00:00:00
+Joiner,Peabody Energy,BTU.N^D16 (expired),2006-11-20 00:00:00
+Leaver,Alberto Culver,ACV.N^K06 (expired),2006-11-17 00:00:00
+Joiner,Cognizant Tech,CTSH.OQ ,2006-11-17 00:00:00
+Joiner,CBRE Group,CBRE.N ,2006-11-10 00:00:00
+Joiner,Fidelity Ntl Inf,FIS.N ,2006-11-10 00:00:00
+Leaver,Fisher,FSH.N^K06 (expired),2006-11-10 00:00:00
+Leaver,Louisiana-Pacifc,LPX.N ,2006-11-10 00:00:00
+Leaver,AmSouth Bancorp,ASO.N^K06 (expired),2006-11-06 00:00:00
+Joiner,Celgene,CELG.OQ^K19 (expired),2006-11-06 00:00:00
+Leaver,CommScope LLC,ANDW.OQ^A08 (expired),2006-10-02 00:00:00
+Leaver,Golden West,GDW.N^J06 (expired),2006-10-02 00:00:00
+Joiner,Smith Intl,SII.N^H10 (expired),2006-10-02 00:00:00
+Joiner,Western Union,WU.N ,2006-10-02 00:00:00
+Joiner,CME Grp,CME.OQ ,2006-08-11 00:00:00
+Leaver,Kerr-McGee,KMG.N^H06 (expired),2006-08-11 00:00:00
+Joiner,Anywhere Real,H.N^D07 (expired),2006-08-01 00:00:00
+Leaver,Avis Budget Grp,CAR.OQ ,2006-08-01 00:00:00
+Leaver,Gateway,GTW.N^J07 (expired),2006-08-01 00:00:00
+Joiner,Travel + Leisure,TNL.N ,2006-08-01 00:00:00
+Leaver,Cooper Tire,CTB.N^F21 (expired),2006-07-18 00:00:00
+Joiner,Windstream Hldg,WIN.OQ^C19 (expired),2006-07-18 00:00:00
+Joiner,CNX Resources,CNX.N ,2006-06-28 00:00:00
+Leaver,Knight Ridder,KRI.N^F06 (expired),2006-06-28 00:00:00
+Joiner,Commerce Bancorp,CBH.N^D08 (expired),2006-06-06 00:00:00
+Leaver,Engelhard,EC.N^F06 (expired),2006-06-06 00:00:00
+Leaver,Albertson,ABS.N^F06 (expired),2006-06-02 00:00:00
+Joiner,Juniper Networks,JNPR.N^G25 (expired),2006-06-02 00:00:00
+Leaver,App Micro Crts,AMCC.OQ^A17 (expired),2006-05-18 00:00:00
+Joiner,Embarq,EQ.N^G09 (expired),2006-05-18 00:00:00
+Leaver,Guidant,GDT.N^D06 (expired),2006-04-24 00:00:00
+Joiner,Legg Mason,LM.N^H20 (expired),2006-04-24 00:00:00
+Leaver,Novartis Vaccine,CHIR.OQ^D06 (expired),2006-04-20 00:00:00
+Joiner,Sandisk,SNDK.OQ^E16 (expired),2006-04-20 00:00:00
+Joiner,Alphabet,GOOGL.OQ ,2006-04-03 00:00:00
+Joiner,BXP,BXP.N ,2006-04-03 00:00:00
+Leaver,Burlington Res,BR.N^D06 (expired),2006-04-03 00:00:00
+Leaver,Cinergy,CIN.N^D06 (expired),2006-04-03 00:00:00
+Joiner,Dean Foods,DF.N^K19 (expired),2006-04-03 00:00:00
+Leaver,Jefferson-Pilot,JP.N^D06 (expired),2006-04-03 00:00:00
+Joiner,Kimco Realty,KIM.N ,2006-04-03 00:00:00
+Leaver,Whirlpool Intl,MYG.N^D06 (expired),2006-04-03 00:00:00
+Leaver,Dana Corp,DCN.N^C06 (expired),2006-03-03 00:00:00
+Joiner,Expand Energy,CHK.N^F20 (expired),2006-03-03 00:00:00
+Joiner,Barr Pharm,BRL.N^L08 (expired),2006-02-27 00:00:00
+Leaver,Scient Atlanta,SFA.N^B06 (expired),2006-02-27 00:00:00
+Joiner,HARMAN,HAR.N^C17 (expired),2006-02-01 00:00:00
+Leaver,Reebok Internati,RBK.N^B06 (expired),2006-02-01 00:00:00
+Leaver,Siebel Systems,SEBL.OQ^B06 (expired),2006-02-01 00:00:00
+Joiner,VeriSign,VRSN.OQ ,2006-02-01 00:00:00
+Joiner,Estee Lauder,EL.N ,2006-01-05 00:00:00
+Leaver,Hewlett Packard,MERQE.OQ^A06 (expired),2006-01-04 00:00:00
+Leaver,MBNA,KRB.N^A06 (expired),2006-01-03 00:00:00
+Leaver,Paramount Skydan,PSKY.OQ ,2006-01-03 00:00:00
+Joiner,Paramount Skydan,PSKY.OQ ,2006-01-03 00:00:00
+Joiner,Viacom,VIAB.OQ^L19 (expired),2006-01-03 00:00:00
+Leaver,Visteon,VC.N^C09 (expired),2006-01-03 00:00:00
+Joiner,Whole Foods,WFM.OQ^H17 (expired),2006-01-03 00:00:00
+Joiner,E W Scripps,SSP.OQ ,2005-12-20 00:00:00
+Leaver,Georgia-Pacific,GP.N^L05 (expired),2005-12-20 00:00:00
+Leaver,Calpine,CPN.N^L05 (expired),2005-12-02 00:00:00
+Joiner,Genworth Fincl,GNW.N ,2005-12-02 00:00:00
+Leaver,AT and T Corp,T.N^K05 (expired),2005-11-21 00:00:00
+Joiner,Amazon.com,AMZN.OQ ,2005-11-21 00:00:00
+Leaver,DPH,DPH.N^J05 (expired),2005-10-11 00:00:00
+Joiner,Patterson,PDCO.OQ^D25 (expired),2005-10-11 00:00:00
+Joiner,Lennar,LEN.N ,2005-10-04 00:00:00
+Joiner,Ameriprise Fin,AMP.N ,2005-10-03 00:00:00
+Leaver,Gillette,G.N^J05 (expired),2005-10-03 00:00:00
+Leaver,Providian Finl,PVN.N^J05 (expired),2005-10-03 00:00:00
+Joiner,Coventry Health,CVH.N^E13 (expired),2005-08-30 00:00:00
+Leaver,May Department,MAY.N^H05 (expired),2005-08-30 00:00:00
+Leaver,Delta Air,DAL.N^J05 (expired),2005-08-19 00:00:00
+Joiner,Pub strg,PSA.N ,2005-08-19 00:00:00
+Joiner,Murphy Oil,MUR.N ,2005-08-15 00:00:00
+Leaver,Nextel Comms,NXTL.OQ^H05 (expired),2005-08-15 00:00:00
+Leaver,Fis Cap Mrkt,SDS.N^H05 (expired),2005-08-12 00:00:00
+Joiner,Vornado Realty,VNO.N ,2005-08-12 00:00:00
+Joiner,Tyson Foods,TSN.N ,2005-08-11 00:00:00
+Leaver,Unocal,UCL.N^H05 (expired),2005-08-11 00:00:00
+Leaver,Toys R US,TOY.N^G05 (expired),2005-07-21 00:00:00
+Joiner,Weatherford,WFT.N^E19 (expired),2005-07-21 00:00:00
+Joiner,Constellation,STZ.N ,2005-07-05 00:00:00
+Joiner,DR Horton,DHI.N ,2005-07-05 00:00:00
+Leaver,Great Lakes Chem,GLK.N^G05 (expired),2005-07-05 00:00:00
+Leaver,Veritas Software,VRTS.OQ^G05 (expired),2005-07-05 00:00:00
+Joiner,Sears,SHLD.OQ^J18 (expired),2005-03-25 00:00:00
+Leaver,Sears Roebuck,S.N^C05 (expired),2005-03-25 00:00:00
+Leaver,Fimer,PWER.OQ^G13 (expired),2005-03-11 00:00:00
+Joiner,Nov,NOV.N ,2005-03-11 00:00:00
+Leaver,Peoplesoft,PSFT.OQ^A05 (expired),2004-12-29 00:00:00
+Joiner,XTO Energy,XTO.N^F10 (expired),2004-12-29 00:00:00
+Joiner,Archstone Smith,ASN.N^J07 (expired),2004-12-20 00:00:00
+Joiner,BBVA USA TX,CBSS.OQ^I07 (expired),2004-12-20 00:00:00
+Leaver,Crane NXT,CXT.N ,2004-12-20 00:00:00
+Leaver,Deluxe,DLX.N ,2004-12-20 00:00:00
+Joiner,Tfcf,TFCFA.OQ^C19 (expired),2004-12-20 00:00:00
+Leaver,Worthington Entp,WOR.N ,2004-12-20 00:00:00
+Joiner,Nxp USA,FSLb.N^L06 (expired),2004-12-03 00:00:00
+Leaver,Winn-Dixie,WIN.N^B05 (expired),2004-12-03 00:00:00
+Joiner,L3 Tech,LLL.N^G19 (expired),2004-12-01 00:00:00
+Leaver,Wellpoint Health,WLP.N^L04 (expired),2004-12-01 00:00:00
+Joiner,Labcorp Hldg,LH.N ,2004-11-01 00:00:00
+Leaver,Southtrust,SOTR.OQ^K04 (expired),2004-11-01 00:00:00
+Joiner,First Citizn Bnk,CIT.N^K09 (expired),2004-10-27 00:00:00
+Leaver,Nw Cngulr Wrles,AWE.N^J04 (expired),2004-10-27 00:00:00
+Leaver,Charter One Finl,CF.N^H04 (expired),2004-08-31 00:00:00
+Joiner,Tapestry,TPR.N ,2004-08-31 00:00:00
+Leaver,ABB Installation,TNB.N^E12 (expired),2004-08-03 00:00:00
+Joiner,Fisher,FSH.N^K06 (expired),2004-08-03 00:00:00
+Leaver,Bank One,ONE.N^G04 (expired),2004-07-01 00:00:00
+Joiner,Gilead Sciences,GILD.OQ ,2004-07-01 00:00:00
+Joiner,Santander Hldg,SOV.N^A09 (expired),2004-07-01 00:00:00
+Leaver,Union Planters,UPC.N^G04 (expired),2004-07-01 00:00:00
+Leaver,Amercn Greetin,AM.N^H13 (expired),2004-05-03 00:00:00
+Joiner,Hospira,HSP.N^I15 (expired),2004-05-03 00:00:00
+Leaver,John Hancock Fin,JHF.N^D04 (expired),2004-04-29 00:00:00
+Joiner,Valero Energy,VLO.N ,2004-04-29 00:00:00
+Leaver,Sprint PCS,PCS.N^D04 (expired),2004-04-23 00:00:00
+Joiner,Viatris,VTRS.OQ ,2004-04-23 00:00:00
+Joiner,Affiliated Comp,ACS.N^B10 (expired),2004-04-02 00:00:00
+Leaver,Travelers Propty,TAPb.N^D04 (expired),2004-04-02 00:00:00
+Joiner,E*TRADE Financl,ETFC.OQ^J20 (expired),2004-04-01 00:00:00
+Leaver,FleetBoston Fin,FBF.N^D04 (expired),2004-04-01 00:00:00
+Joiner,Caremark Rx,CMX.N^C07 (expired),2004-03-25 00:00:00
+Leaver,Tupperware,TUP.N^I24 (expired),2004-03-25 00:00:00
+Leaver,Concord EFS,CE.N^B04 (expired),2004-02-27 00:00:00
+Joiner,M&T Bnk US,MTB.N ,2004-02-27 00:00:00
+Leaver,PSEG,PEG.N ,2003-11-28 00:00:00
+Joiner,PSEG,PEG.N ,2003-11-28 00:00:00
+Joiner,Biogen,BIIB.OQ ,2003-11-13 00:00:00
+Leaver,Biogen MA,BGEN.OQ^K03 (expired),2003-11-13 00:00:00
+Joiner,Evernorth Health,ESRX.OQ^L18 (expired),2003-09-26 00:00:00
+Leaver,Quintiles,QTRN.OQ^I03 (expired),2003-09-26 00:00:00
+Leaver,McDermott Intern,MDR.N^A20 (expired),2003-08-20 00:00:00
+Leaver,Medco Health Sol,MHS_w.N^H03 (expired),2003-08-20 00:00:00
+Joiner,Medco Health Sol,MHS_w.N^H03 (expired),2003-08-20 00:00:00
+Joiner,Medco Health Sol,MHS.N^D12 (expired),2003-08-20 00:00:00
+Leaver,GenOn Energ,MIR.N^G03 (expired),2003-07-17 00:00:00
+Joiner,Prologis MD,PLD.N^F11 (expired),2003-07-17 00:00:00
+Joiner,Federated Hermes,FHI.N ,2003-04-16 00:00:00
+Leaver,Pharmacia,PHA.N^D03 (expired),2003-04-16 00:00:00
+Leaver,Monster Wrldwd,MWW.N^K16 (expired),2003-04-02 00:00:00
+Joiner,Monster Wrldwd,MWW.N^K16 (expired),2003-04-02 00:00:00
+Joiner,Gen Digital,GEN.OQ ,2003-03-31 00:00:00
+Leaver,HSBC Fnce,HI.N^C03 (expired),2003-03-31 00:00:00
+Leaver,Encompass Health,HRC.N^C03 (expired),2003-03-21 00:00:00
+Joiner,McCormick,MKC.N ,2003-03-21 00:00:00
+Joiner,Aimco,AIV.N ,2003-03-14 00:00:00
+Leaver,American Airline,AMR.N^A12 (expired),2003-03-14 00:00:00
+Joiner,AutoNation,AN.N ,2003-02-24 00:00:00
+Leaver,Northrp Grm Spce,TRW.N^L02 (expired),2002-12-12 00:00:00
+Joiner,QuestDiagnostics,DGX.N ,2002-12-12 00:00:00
+Leaver,Comcast,CMCSK.OQ^L15 (expired),2002-11-19 00:00:00
+Joiner,Comcast,CMCSA.OQ ,2002-11-19 00:00:00
+Joiner,Reynolds Amricn,RAI.N^G17 (expired),2002-09-04 00:00:00
+Leaver,ConocoPhlip Hldg,COC.N^H02 (expired),2002-09-03 00:00:00
+Leaver,Microchip Commns,VTSS.OQ^F06 (expired),2002-08-21 00:00:00
+Joiner,Travelers Propty,TAPb.N^D04 (expired),2002-08-21 00:00:00
+Joiner,Monsanto,MON.N^F18 (expired),2002-08-14 00:00:00
+Leaver,Palm,PALM.OQ^G10 (expired),2002-08-14 00:00:00
+Leaver,CNO Fincl Grp,CNC.N^H02 (expired),2002-07-25 00:00:00
+Joiner,Elevance Health,ELV.N ,2002-07-25 00:00:00
+Leaver,Alcan,AL.N^K07 (expired),2002-07-22 00:00:00
+Leaver,Barrick Mining,B.N ,2002-07-22 00:00:00
+Joiner,Electronic Arts,EA.OQ ,2002-07-22 00:00:00
+Joiner,Fis Cap Mrkt,SDS.N^H05 (expired),2002-07-22 00:00:00
+Joiner,Goldman Sachs,GS.N ,2002-07-22 00:00:00
+Leaver,Inco,N.N^K06 (expired),2002-07-22 00:00:00
+Leaver,Nortel Networks,NT.N^A09 (expired),2002-07-22 00:00:00
+Leaver,Placer Dome,PDG.N^C06 (expired),2002-07-22 00:00:00
+Joiner,Principal Fincl,PFG.OQ ,2002-07-22 00:00:00
+Joiner,Prudential Finl,PRU.N ,2002-07-22 00:00:00
+Leaver,Shell,SHEL.N ,2002-07-22 00:00:00
+Joiner,UPS,UPS.N ,2002-07-22 00:00:00
+Leaver,Unilever,UN.N^K20 (expired),2002-07-22 00:00:00
+Joiner,eBay,EBAY.OQ ,2002-07-22 00:00:00
+Leaver,Immunex Corp,IMNX.O^G02 (expired),2002-07-17 00:00:00
+Joiner,North Fork Banc,NFB.N^L06 (expired),2002-07-17 00:00:00
+Leaver,Lakestar Semi,CNXT.OQ^D11 (expired),2002-06-26 00:00:00
+Joiner,Simon Prop Grp,SPG.N ,2002-06-26 00:00:00
+Joiner,Apollo Edu Grp,APOL.OQ^B17 (expired),2002-05-15 00:00:00
+Joiner,BJ Serv,BJS.N^D10 (expired),2002-05-15 00:00:00
+Leaver,MCI,WCOEQ.OQ^G02 (expired),2002-05-15 00:00:00
+Leaver,US Airways Group,U.N^H02 (expired),2002-05-15 00:00:00
+Leaver,Sapient,SAPE.OQ^B15 (expired),2002-05-13 00:00:00
+Joiner,Trane,TT.N^F08 (expired),2002-05-13 00:00:00
+Joiner,Frst Horizon,FHN.N ,2002-05-06 00:00:00
+Joiner,Marshall Ilsley,MI.N^G11 (expired),2002-02-11 00:00:00
+Leaver,Willamette,WLL.N^C02 (expired),2002-02-08 00:00:00
+Leaver,Niagara Mohwk Hl,NMK.N^A02 (expired),2002-02-01 00:00:00
+Joiner,Chubb Ltd CH,CB.N ,2002-01-30 00:00:00
+Joiner,Westrock MWV,MWV.N^G15 (expired),2002-01-30 00:00:00
+Leaver,Mead,MEA.N^A02 (expired),2002-01-29 00:00:00
+Joiner,Plum Creek Timb,PCL.N^B16 (expired),2002-01-17 00:00:00
+Leaver,Sears,KM.N^L02 (expired),2002-01-17 00:00:00
+Leaver,FMC,FMC.N ,2002-01-02 00:00:00
+Joiner,Waters,WAT.N ,2002-01-02 00:00:00
+Leaver,Homestake,HM.N^L01 (expired),2001-12-17 00:00:00
+Joiner,Jones Group,JNY.N^D14 (expired),2001-12-17 00:00:00
+Joiner,Genzyme,GENZ.OQ^D11 (expired),2001-12-14 00:00:00
+Leaver,Nestle Purina,RAL.N^L01 (expired),2001-12-13 00:00:00
+Joiner,Equity Resident,EQR.N ,2001-12-03 00:00:00
+Leaver,Natl Serv Inds,NSI.N^H03 (expired),2001-12-03 00:00:00
+Leaver,Eron Dissolution,ENE.N^A02 (expired),2001-11-30 00:00:00
+Joiner,Nvidia,NVDA.OQ ,2001-11-30 00:00:00
+Leaver,GPU Inc,GPU.N^K01 (expired),2001-11-07 00:00:00
+Joiner,Health Mgmt,HMA.N^A14 (expired),2001-11-07 00:00:00
+Joiner,Equity Office,EOP.N^B07 (expired),2001-10-10 00:00:00
+Leaver,Global Crossing,GX.N^A02 (expired),2001-10-10 00:00:00
+Joiner,Teco Energy,TE.N^G16 (expired),2001-10-10 00:00:00
+Leaver,Texaco,TX.N^J01 (expired),2001-10-10 00:00:00
+Joiner,Immunex Corp,IMNX.O^G02 (expired),2001-09-21 00:00:00
+Leaver,Tosco,TOS.N^I01 (expired),2001-09-18 00:00:00
+Leaver,BroadVision,BVSN.OQ^C06 (expired),2001-09-04 00:00:00
+Joiner,IGT,IGT.N^D15 (expired),2001-09-04 00:00:00
+Joiner,XL Grp,XL.N^I18 (expired),2001-09-04 00:00:00
+Leaver,Wachovia,WB.N^H01 (expired),2001-08-31 00:00:00
+Joiner,Cencora,COR.N ,2001-08-30 00:00:00
+Joiner,Ciena,CIEN.N ,2001-08-30 00:00:00
+Leaver,Corebridge Life,AGC.N^H01 (expired),2001-08-30 00:00:00
+Leaver,ONEOK,OKE.N ,2001-08-30 00:00:00
+Leaver,Timken,TKR.N ,2001-08-07 00:00:00
+Joiner,Zimmer Biomet,ZBH.N ,2001-08-07 00:00:00
+Joiner,Family Dlr,FDO.N^G15 (expired),2001-08-06 00:00:00
+Joiner,Microchip Strg,PMCS.OQ^A16 (expired),2001-08-03 00:00:00
+Leaver,Quaker Oats Co,OAT.N^H01 (expired),2001-08-03 00:00:00
+Joiner,Nw Cngulr Wrles,AWE.N^J04 (expired),2001-07-09 00:00:00
+Leaver,Potlatchdeltic,PCH.OQ^B26 (expired),2001-07-09 00:00:00
+Leaver,Longs Drug Store,LDG.N^J08 (expired),2001-07-02 00:00:00
+Joiner,Rockwell Collins,COL.N^K18 (expired),2001-07-02 00:00:00
+Leaver,Harcourt Gen,H.N^G01 (expired),2001-06-28 00:00:00
+Joiner,John Hancock Fin,JHF.N^D04 (expired),2001-06-28 00:00:00
+Leaver,ALZA,AZA.N^F01 (expired),2001-06-25 00:00:00
+Joiner,Zions Bancorp,ZION.OQ ,2001-06-25 00:00:00
+Leaver,MCI,MCWEQ.OQ^G02 (expired),2001-06-11 00:00:00
+Joiner,MCI,MCWEQ.OQ^G02 (expired),2001-06-08 00:00:00
+Joiner,Monster Wrldwd,MWW.N^K16 (expired),2001-06-04 00:00:00
+Leaver,Tyco Capital,CIT.N^F01 (expired),2001-06-04 00:00:00
+Joiner,Pepsi Bottling,PBG.N^C10 (expired),2001-05-14 00:00:00
+Leaver,Steel Excel,ADPT.OQ^H10 (expired),2001-05-14 00:00:00
+Leaver,Briggs,BGG.N^G20 (expired),2001-04-03 00:00:00
+Joiner,GenOn Energ,MIR.N^G03 (expired),2001-04-03 00:00:00
+Joiner,Concord EFS,CE.N^B04 (expired),2001-04-02 00:00:00
+Joiner,Fiserv,FISV.OQ ,2001-04-02 00:00:00
+Leaver,Old Kent Fin,OK.N^D01 (expired),2001-04-02 00:00:00
+Leaver,Thl/Cannae,CEN.N^K07 (expired),2001-04-02 00:00:00
+Joiner,Cintas,CTAS.OQ ,2001-03-01 00:00:00
+Leaver,Summit Bancorp,SUB.N^C01 (expired),2001-03-01 00:00:00
+Joiner,Frontier Comm,FTR.OQ^D20 (expired),2001-02-27 00:00:00
+Leaver,US Bancorp,FSR.N^B01 (expired),2001-02-27 00:00:00
+Leaver,Union Carbide,UK.N^B01 (expired),2001-02-07 00:00:00
+Joiner,Univision Comm,UVN.N^C07 (expired),2001-02-07 00:00:00
+Leaver,El Paso CGP,CGP.N^A01 (expired),2001-01-30 00:00:00
+Joiner,Jabil,JBL.N ,2001-01-30 00:00:00
+Leaver,Historic TW,TWX.N^A01 (expired),2001-01-16 00:00:00
+Joiner,Noble Corp,NE.N^H20 (expired),2001-01-16 00:00:00
+Joiner,App Micro Crts,AMCC.OQ^A17 (expired),2001-01-02 00:00:00
+Leaver,Fluor,FLR_w.N^L00 (expired),2001-01-02 00:00:00
+Leaver,Alpha Appalachia,MEE.N^F11 (expired),2000-12-22 00:00:00
+Joiner,Fluor,FLR_w.N^L00 (expired),2000-12-22 00:00:00
+Joiner,Fluor,FLR.N ,2000-12-22 00:00:00
+Leaver,Aetna,AET_w.N^L00 (expired),2000-12-18 00:00:00
+Joiner,Aetna,AET.N^K18 (expired),2000-12-18 00:00:00
+Joiner,Aetna,AET_w.N^L00 (expired),2000-12-14 00:00:00
+Leaver,Aetna,AET.N^K18 (expired),2000-12-14 00:00:00
+Joiner,Kinder Kansas,KMI.N^E07 (expired),2000-12-12 00:00:00
+Joiner,Microchip Commns,VTSS.OQ^F06 (expired),2000-12-12 00:00:00
+Leaver,Nabisco Grp Hldg,NGH.N^L00 (expired),2000-12-12 00:00:00
+Leaver,Primary PDC,PRD.N^J01 (expired),2000-12-12 00:00:00
+Joiner,QLogic,QLGC.OQ^H16 (expired),2000-12-12 00:00:00
+Leaver,Russell,RML.N^H06 (expired),2000-12-12 00:00:00
+Leaver,Springs Inds,SMI.N^I01 (expired),2000-12-12 00:00:00
+Joiner,Stryker,SYK.N ,2000-12-12 00:00:00
+Joiner,Allegheny Enrgy,AYE.N^B11 (expired),2000-12-11 00:00:00
+Leaver,Bethlehem Steel,BHMSQ.OB^A04 (expired),2000-12-11 00:00:00
+Leaver,Crown Holdings,CCK.N ,2000-12-11 00:00:00
+Joiner,Intuit,INTU.OQ ,2000-12-11 00:00:00
+Joiner,MetLife,MET.N ,2000-12-11 00:00:00
+Leaver,O-I Glass,OI.N ,2000-12-11 00:00:00
+Joiner,Octave Specialty,ABK.N^K10 (expired),2000-12-11 00:00:00
+Joiner,Symbol Tech,SBL.N^A07 (expired),2000-12-11 00:00:00
+Leaver,Vivendi Exchang,VO.N^L00 (expired),2000-12-11 00:00:00
+Leaver,W R Grace,GRA.N^I21 (expired),2000-12-11 00:00:00
+Joiner,Robert Half,RHI.N ,2000-12-05 00:00:00
+Leaver,Associates First,AFS.N^L00 (expired),2000-12-04 00:00:00
+Joiner,Calpine,CPN.N^L05 (expired),2000-12-01 00:00:00
+Leaver,Florida Progress,FPC.N^K00 (expired),2000-12-01 00:00:00
+Leaver,Fort James,FJ.N^K00 (expired),2000-11-24 00:00:00
+Joiner,Novartis Vaccine,CHIR.OQ^D06 (expired),2000-11-24 00:00:00
+Joiner,Forest Labs,FRX.N^G14 (expired),2000-11-22 00:00:00
+Leaver,Veritas Soft,SEG.N^K00 (expired),2000-11-22 00:00:00
+Joiner,Starwood Hotls,HOT.N^I16 (expired),2000-11-17 00:00:00
+Joiner,BroadVision,BVSN.OQ^C06 (expired),2000-11-06 00:00:00
+Leaver,Paine Webber,PWJ.N^K00 (expired),2000-11-06 00:00:00
+Leaver,Columbia Energy,CG.N^K00 (expired),2000-11-02 00:00:00
+Joiner,EOG Resources,EOG.N ,2000-11-02 00:00:00
+Leaver,Eastern Enter,EFU.N^K00 (expired),2000-11-02 00:00:00
+Joiner,NiSource,NI.N ,2000-11-02 00:00:00
+Joiner,Fimer,PWER.OQ^G13 (expired),2000-10-23 00:00:00
+Leaver,Unicom Corp,UCM.N^J00 (expired),2000-10-23 00:00:00
+Leaver,Mallinckro,MKG.N^J00 (expired),2000-10-18 00:00:00
+Joiner,Nabors Inds,NBR.N ,2000-10-18 00:00:00
+Joiner,King Pharm,KG.N^C11 (expired),2000-10-04 00:00:00
+Leaver,Young & Rubicam,YNR.N^J00 (expired),2000-10-04 00:00:00
+Leaver,Best Foods,BFO.N^J00 (expired),2000-10-03 00:00:00
+Leaver,Dun & Bradstreet,DNB.N^B19 (expired),2000-10-03 00:00:00
+Joiner,Dynegy,DYN.N^G12 (expired),2000-10-03 00:00:00
+Joiner,Moody's,MCO.N ,2000-10-03 00:00:00
+Joiner,Avaya,AV.N^J07 (expired),2000-10-02 00:00:00
+Leaver,Owens Corning,OWC.N^L02 (expired),2000-10-02 00:00:00
+Joiner,Devon Energy,DVN.N ,2000-08-30 00:00:00
+Leaver,Great Atlantic,GAP.N^L10 (expired),2000-08-30 00:00:00
+Joiner,Keyspan,KSE.N^H07 (expired),2000-08-21 00:00:00
+Leaver,New Century Ener,NCE.N^H00 (expired),2000-08-21 00:00:00
+Leaver,3Com,COMS.OQ^D10 (expired),2000-07-28 00:00:00
+Joiner,Palm,PALM.OQ^G10 (expired),2000-07-28 00:00:00
+Leaver,Rite Aid,RAD.N^J23 (expired),2000-07-27 00:00:00
+Joiner,Viavi Solutions,VIAV.OQ ,2000-07-27 00:00:00
+Leaver,Anadarko Hldg,UPR.N^G00 (expired),2000-07-17 00:00:00
+Joiner,Tyco Capital,CIT.N^F01 (expired),2000-07-17 00:00:00
+Joiner,Janus US Hldg,JNS.N^E17 (expired),2000-07-13 00:00:00
+Leaver,KC Southern,KSU.N^L21 (expired),2000-07-13 00:00:00
+Joiner,Qwest Comms Intl,Q.N^D11 (expired),2000-07-06 00:00:00
+Joiner,Broadco,BRCM.OQ^B16 (expired),2000-07-03 00:00:00
+Leaver,GTE,GTE.N^G00 (expired),2000-07-03 00:00:00
+Joiner,Hewlett Packard,MERQE.OQ^A06 (expired),2000-06-29 00:00:00
+Leaver,MI 2009,MZ.N^E08 (expired),2000-06-29 00:00:00
+Leaver,Ricoh USA,IKN.N^K08 (expired),2000-06-29 00:00:00
+Joiner,Visteon,VC.N^C09 (expired),2000-06-29 00:00:00
+Leaver,Warner Lambert,WLA.N^F00 (expired),2000-06-26 00:00:00
+Leaver,Graphics Prpty,SGI.N^K05 (expired),2000-06-21 00:00:00
+Joiner,Sanmina,SANM.OQ ,2000-06-21 00:00:00
+Joiner,Tiffany,TIF.N^A21 (expired),2000-06-21 00:00:00
+Leaver,Champion Intl,CHA.N^F00 (expired),2000-06-19 00:00:00
+Joiner,Charter One Finl,CF.N^H04 (expired),2000-06-19 00:00:00
+Joiner,Novellus Systems,NVLS.OQ^F12 (expired),2000-06-19 00:00:00
+Leaver,AEP Texas,CSR.N^F00 (expired),2000-06-15 00:00:00
+Leaver,Comcast MO Grp,UMG.N^F00 (expired),2000-06-15 00:00:00
+Joiner,Medimmune LLC,MEDI.OQ^F07 (expired),2000-06-15 00:00:00
+Joiner,Convergys,CVG.N^J18 (expired),2000-06-13 00:00:00
+Leaver,Times Mirror,TMC.N^F00 (expired),2000-06-13 00:00:00
+Leaver,Siemens Medical,SMS.N^G00 (expired),2000-06-08 00:00:00
+Joiner,Starbucks,SBUX.OQ ,2000-06-08 00:00:00
+Joiner,Agilent,A.N ,2000-06-05 00:00:00
+Leaver,NACCO Industries,NC.N ,2000-06-05 00:00:00
+Leaver,Mirage Resorts,MIR.N^E00 (expired),2000-06-01 00:00:00
+Joiner,SE IT,APCC.OQ^B07 (expired),2000-06-01 00:00:00
+Leaver,Jostens,JOS.N^E00 (expired),2000-05-10 00:00:00
+Joiner,Maxim Integrated,MXIM.OQ^J07 (expired),2000-05-10 00:00:00
+Leaver,CBS Co,CBS.N^E00 (expired),2000-05-05 00:00:00
+Leaver,Reynolds Metals,RLM.N^E00 (expired),2000-05-05 00:00:00
+Joiner,Sapient,SAPE.OQ^B15 (expired),2000-05-05 00:00:00
+Joiner,Siebel Systems,SEBL.OQ^B06 (expired),2000-05-05 00:00:00
+Joiner,Altera,ALTR.OQ^L15 (expired),2000-04-18 00:00:00
+Leaver,Atlantic Richfld,ARC.N^D00 (expired),2000-04-18 00:00:00
+Joiner,Linear Tech,LLTC.OQ^C17 (expired),2000-04-03 00:00:00
+Leaver,Pep Boys - Manny,PBY.N^B16 (expired),2000-04-03 00:00:00
+Leaver,Pharmacia Upjhn,PNU.N^C00 (expired),2000-04-03 00:00:00
+Joiner,Veritas Software,VRTS.OQ^G05 (expired),2000-04-03 00:00:00
+Joiner,Sabre Hldgs,TSG.N^D07 (expired),2000-03-16 00:00:00
+Leaver,Service corp,SCI.N ,2000-03-16 00:00:00
+Joiner,Lakestar Semi,CNXT.OQ^D11 (expired),2000-02-04 00:00:00
+Joiner,Biogen MA,BGEN.OQ^K03 (expired),2000-01-31 00:00:00
+Leaver,Cons Natural Gas,CNG.N^A00 (expired),2000-01-31 00:00:00
+Leaver,Fleetwood Enter,FLE.N^A09 (expired),2000-01-31 00:00:00
+Leaver,Foter Wheler,FWC.N^K02 (expired),2000-01-31 00:00:00
+Joiner,Harley Davidson,HOG.N ,2000-01-31 00:00:00
+Joiner,Young & Rubicam,YNR.N^J00 (expired),2000-01-06 00:00:00
+Joiner,NCR Voyix,VYX.N ,2000-01-04 00:00:00
+Leaver,RNYSC,RNB.N^L99 (expired),2000-01-03 00:00:00
+Leaver,Helmerich,HP.N ,1999-12-31 00:00:00
+Joiner,Transocea,RIG.N ,1999-12-31 00:00:00
+Joiner,Altaba,AABA.OQ^J19 (expired),1999-12-08 00:00:00
+Leaver,Firstgroup Intl,LDW.N^L00 (expired),1999-12-08 00:00:00
+Joiner,Old Kent Fin,OK.N^D01 (expired),1999-12-02 00:00:00
+Joiner,Citrix Systems,CTXS.OQ^J22 (expired),1999-12-01 00:00:00
+Leaver,Mobil,MOB.N^K99 (expired),1999-12-01 00:00:00
+Joiner,Molex,MOLX.OQ^L13 (expired),1999-12-01 00:00:00
+Joiner,ATI,ATI.N ,1999-11-30 00:00:00
+Leaver,ATI,ALT.N^K99 (expired),1999-11-30 00:00:00
+Leaver,PacifiCorp,PPW.N^L99 (expired),1999-11-30 00:00:00
+Leaver,King World Prod,KWP.N^K99 (expired),1999-11-16 00:00:00
+Joiner,Quintiles,QTRN.OQ^I03 (expired),1999-11-16 00:00:00
+Leaver,CNH Ind,CSE.N^K99 (expired),1999-11-15 00:00:00
+Joiner,Teradyne,TER.OQ ,1999-11-15 00:00:00
+Leaver,L3harris Tech,LHX.N ,1999-11-08 00:00:00
+Joiner,Xilinx,XLNX.OQ^B22 (expired),1999-11-08 00:00:00
+Joiner,Pactiv,PTV.N^K10 (expired),1999-11-05 00:00:00
+Leaver,Tenneco,TEN.N^K22 (expired),1999-11-05 00:00:00
+Leaver,ASARCO,AR.N^K99 (expired),1999-10-27 00:00:00
+Joiner,Comverse Tech,CMVT.OQ^B07 (expired),1999-10-27 00:00:00
+Joiner,El Paso,EP.N^E12 (expired),1999-10-26 00:00:00
+Leaver,Sonat,SNT.N^J99 (expired),1999-10-26 00:00:00
+Leaver,Cyprus Amax,CYM.N^L99 (expired),1999-10-18 00:00:00
+Joiner,Leggett & Platt,LEG.N ,1999-10-18 00:00:00
+Leaver,Data General,DGN.N^J99 (expired),1999-10-13 00:00:00
+Joiner,T Rowe Price Grp,TROW.OQ ,1999-10-13 00:00:00
+Leaver,AT&T Teleholding,AIT.N^J99 (expired),1999-10-12 00:00:00
+Joiner,Analog Devices,ADI.OQ ,1999-10-11 00:00:00
+Joiner,Pinnacle West,PNW.N ,1999-10-04 00:00:00
+Leaver,Pioneer Hi Bred,PHB.N^J99 (expired),1999-10-04 00:00:00
+Joiner,20230930-DK,BBBY.OQ^E23 (expired),1999-10-01 00:00:00
+Leaver,Bk of Boston,BKB.N^J99 (expired),1999-10-01 00:00:00
+Leaver,Fruit of Loom,FTL.N^E00 (expired),1999-10-01 00:00:00
+Joiner,Steel Excel,ADPT.OQ^H10 (expired),1999-10-01 00:00:00
+Leaver,Global Cros Nrt,FRO.N^I99 (expired),1999-09-29 00:00:00
+Joiner,Global Crossing,GX.N^A02 (expired),1999-09-29 00:00:00
+Leaver,Merctile Bancorp,MTL.N^I99 (expired),1999-09-20 00:00:00
+Joiner,Tosco,TOS.N^I01 (expired),1999-09-20 00:00:00
+Joiner,Lexmark Intl,LXK.N^K16 (expired),1999-08-13 00:00:00
+Leaver,Raychem,RYC.N^H99 (expired),1999-08-13 00:00:00
+Leaver,Battle Mtn Gold,BMG.N^A01 (expired),1999-08-09 00:00:00
+Joiner,ConocoPhlip Hldg,COC.N^H02 (expired),1999-08-09 00:00:00
+Joiner,Allied Waste Ind,AW.N^L08 (expired),1999-08-02 00:00:00
+Leaver,Browning-Ferris,BFI.N^H99 (expired),1999-08-02 00:00:00
+Leaver,ChampionX.,NLC.N^L99 (expired),1999-08-02 00:00:00
+Joiner,CommScope (US),ADCT.OQ^L10 (expired),1999-08-02 00:00:00
+Joiner,Qualcomm,QCOM.OQ ,1999-07-22 00:00:00
+Leaver,Transamerica,TA.N^G99 (expired),1999-07-22 00:00:00
+Joiner,Vulcan Matls,VMC.N ,1999-07-01 00:00:00
+Joiner,Best Buy,BBY.N ,1999-06-30 00:00:00
+Leaver,Unum Group,PVT.N^F99 (expired),1999-06-30 00:00:00
+Leaver,Verizon Americas,ATI.N^F99 (expired),1999-06-29 00:00:00
+Leaver,Ascend Comm,ASND.O^F99 (expired),1999-06-25 00:00:00
+Joiner,NetApp,NTAP.OQ ,1999-06-25 00:00:00
+Leaver,American Stores,ASC.N^F99 (expired),1999-06-24 00:00:00
+Joiner,ODP,ODP.OQ^L25 (expired),1999-06-24 00:00:00
+Joiner,Florida Progress,FPC.N^K00 (expired),1999-06-22 00:00:00
+Leaver,Morton Intl,MII.N^F99 (expired),1999-06-22 00:00:00
+Joiner,Nabisco Grp Hldg,NGH.N^L00 (expired),1999-06-15 00:00:00
+Joiner,Wellpoint Health,WLP.N^L04 (expired),1999-06-09 00:00:00
+Leaver,Deutsche Bk,BT.N^F99 (expired),1999-06-04 00:00:00
+Joiner,Paine Webber,PWJ.N^K00 (expired),1999-06-04 00:00:00
+Joiner,Aflac,AFL.N ,1999-05-28 00:00:00
+Joiner,DPH,DPH.N^J05 (expired),1999-05-28 00:00:00
+Leaver,Fred Meyer,FMY.N^E99 (expired),1999-05-28 00:00:00
+Leaver,Moore Wallace,MWI.N^C04 (expired),1999-05-28 00:00:00
+Leaver,Applied Biosyst,PKN.N^E99 (expired),1999-05-06 00:00:00
+Joiner,Applied Biosyst,ABI.N^K08 (expired),1999-05-06 00:00:00
+Joiner,CMS Energy,CMS.N ,1999-05-03 00:00:00
+Leaver,Union Camp,UCC.N^D99 (expired),1999-05-03 00:00:00
+Leaver,Aeroquip-Vickers,ANV.N^D99 (expired),1999-04-12 00:00:00
+Joiner,Allergan,AGN.N^E20 (expired),1999-04-12 00:00:00
+Joiner,KC Southern,KSU.N^L21 (expired),1999-04-05 00:00:00
+Leaver,TE corp,AMP.N^D99 (expired),1999-04-05 00:00:00
+Joiner,Lumen Tech,LUMN.N ,1999-03-25 00:00:00
+Leaver,Rubbermaid,RBD.N^C99 (expired),1999-03-25 00:00:00
+Joiner,Worthington Entp,WOR.N ,1999-03-22 00:00:00
+Leaver,Worthington Entp,WOR ,1999-03-22 00:00:00
+Joiner,AmSouth Bancorp,ASO.N^K06 (expired),1999-03-10 00:00:00
+Leaver,TCI Commun,TCOMA.O^C99 (expired),1999-03-10 00:00:00
+Leaver,Oryx Energy,ORX.N^B99 (expired),1999-03-01 00:00:00
+Joiner,Southtrust,SOTR.OQ^K04 (expired),1999-03-01 00:00:00
+Leaver,HBO & COMPANY,HBOC.O^A99 (expired),1999-01-13 00:00:00
+Joiner,McKesson,MCK.N ,1999-01-13 00:00:00
+Leaver,BP Nrth Amrc,AN.N^L98 (expired),1999-01-04 00:00:00
+Joiner,Compuware,CPWR.OQ^L14 (expired),1999-01-04 00:00:00
+Leaver,Corebridge Fincl,SAI.N^L98 (expired),1999-01-04 00:00:00
+Leaver,Foot Locker,FL.N^I25 (expired),1999-01-04 00:00:00
+Joiner,Time Warner,TWX.N^F18 (expired),1999-01-04 00:00:00
+Joiner,US Bancorp,FSR.N^B01 (expired),1999-01-04 00:00:00
+Leaver,PennzEnergy,PZE.N^H99 (expired),1998-12-31 00:00:00
+Joiner,Solectron,SLR.N^J07 (expired),1998-12-31 00:00:00
+Joiner,Carnivl,CCL.N ,1998-12-22 00:00:00
+Leaver,General Re,GRN.N^L98 (expired),1998-12-22 00:00:00
+Leaver,Armco,AS.N^I99 (expired),1998-11-24 00:00:00
+Joiner,Sprint PCS,PCS.N^D04 (expired),1998-11-24 00:00:00
+Joiner,Danaher,DHR.N ,1998-11-18 00:00:00
+Leaver,Smurfit-Stone,STO.N^K98 (expired),1998-11-18 00:00:00
+Leaver,Old Carco,C.N^K98 (expired),1998-11-13 00:00:00
+Joiner,Safeway US,SWY.N^A15 (expired),1998-11-13 00:00:00
+Joiner,New Century Ener,NCE.N^H00 (expired),1998-11-03 00:00:00
+Leaver,Wells Fargo,WFC.N^K98 (expired),1998-11-02 00:00:00
+Joiner,Citigroup,C.N ,1998-10-08 00:00:00
+Joiner,Coca-Cola UK,CCEP.OQ ,1998-10-08 00:00:00
+Leaver,SPX Tech,GSX.N^J98 (expired),1998-10-07 00:00:00
+Joiner,Staples,SPLS.OQ^I17 (expired),1998-10-07 00:00:00
+Joiner,AES Corp,AES.N ,1998-10-02 00:00:00
+Joiner,BMC Software,BMC.OQ^I13 (expired),1998-10-02 00:00:00
+Leaver,DII Indus,DI.N^I98 (expired),1998-10-02 00:00:00
+Leaver,First Chicgo NBD,FCN.N^J98 (expired),1998-10-02 00:00:00
+Leaver,HF Ahmanson Co,AHM.N^J98 (expired),1998-10-02 00:00:00
+Joiner,Peoplesoft,PSFT.OQ^A05 (expired),1998-10-02 00:00:00
+Leaver,US Surgical,USS.N^J98 (expired),1998-10-02 00:00:00
+Leaver,Bank America,BAC.N^I98 (expired),1998-10-01 00:00:00
+Joiner,Paychex,PAYX.OQ ,1998-10-01 00:00:00
+Joiner,Union Planters,UPC.N^G04 (expired),1998-10-01 00:00:00
+Leaver,MANOR CARE,MNR.N^I98 (expired),1998-09-28 00:00:00
+Joiner,Manor Care,HCR.N^L07 (expired),1998-09-28 00:00:00
+Leaver,Citigroup,C.N ,1998-09-21 00:00:00
+Leaver,MCI Comm,MCIC.O^I98 (expired),1998-09-16 00:00:00
+Leaver,Nortel Ntwrks NA,BAY.N^H98 (expired),1998-08-31 00:00:00
+Joiner,Unum Group,PVT.N^F99 (expired),1998-08-31 00:00:00
+Leaver,Alcatel Lct Hldg,DIGI.O^I98 (expired),1998-08-28 00:00:00
+Joiner,Regions Fincl,RF.N ,1998-08-28 00:00:00
+Joiner,Kohls,KSS.N ,1998-08-14 00:00:00
+Leaver,Mercantile Store,MST.N^H98 (expired),1998-08-14 00:00:00
+Joiner,Peraton Entp,EDS.N^H08 (expired),1998-08-10 00:00:00
+Leaver,Western Atlas,WAI.N^H98 (expired),1998-08-10 00:00:00
+Joiner,Dollar General,DG.N^G07 (expired),1998-07-16 00:00:00
+Leaver,Gian of Maryland,GFSa.A^K98 (expired),1998-07-16 00:00:00
+Joiner,Waste Mgmt,WM.N ,1998-07-16 00:00:00
+Leaver,Waste Mgmt Hldg,WMX.N^G98 (expired),1998-07-16 00:00:00
+Leaver,Echlin Inc,ECH.N^G98 (expired),1998-07-10 00:00:00
+Joiner,Fred Meyer,FMY.N^E99 (expired),1998-07-10 00:00:00
+Joiner,Bear Stearns Cos,BSC.N^F08 (expired),1998-07-01 00:00:00
+Leaver,Bnfcal Co,BNL.N^F98 (expired),1998-07-01 00:00:00
+Joiner,Capital One Fin,COF.N ,1998-07-01 00:00:00
+Leaver,Conseco Finl,GNT.N^G98 (expired),1998-07-01 00:00:00
+Leaver,Iqvia,RX.N^C10 (expired),1998-07-01 00:00:00
+Joiner,Iqvia,RX.N^C10 (expired),1998-07-01 00:00:00
+Leaver,Ryerson,RYI.N^J07 (expired),1998-07-01 00:00:00
+Joiner,SLM,SLM.OQ ,1998-07-01 00:00:00
+Leaver,Pacific Enter,PET.N^F98 (expired),1998-06-30 00:00:00
+Joiner,Sempra USA,SRE.N ,1998-06-30 00:00:00
+Joiner,Ascend Comm,ASND.O^F99 (expired),1998-06-12 00:00:00
+Leaver,Compaq Latin,DEC.N^F98 (expired),1998-06-12 00:00:00
+Leaver,Corestates Finl,CFL.N^D98 (expired),1998-04-29 00:00:00
+Joiner,Franklin Rsc,BEN.N ,1998-04-29 00:00:00
+Joiner,Gateway,GTW.N^J07 (expired),1998-04-27 00:00:00
+Leaver,USF & G CORP,FG.N^D98 (expired),1998-04-27 00:00:00
+Joiner,Associates First,AFS.N^L00 (expired),1998-04-08 00:00:00
+Leaver,Charming Shoppes,CHRS.OQ^F12 (expired),1998-04-08 00:00:00
+Leaver,Harland Clarke,JH.N^E07 (expired),1998-04-01 00:00:00
+Joiner,Nextel Comms,NXTL.OQ^H05 (expired),1998-04-01 00:00:00
+Joiner,Sealed Air,SEE.N ,1998-04-01 00:00:00
+Leaver,Sfty Kln,SK.N^E98 (expired),1998-04-01 00:00:00
+Leaver,ITT Co,ITT.N^B98 (expired),1998-02-23 00:00:00
+Joiner,Merctile Bancorp,MTL.N^I99 (expired),1998-02-23 00:00:00
+Joiner,Northern Trust,NTRS.OQ ,1998-01-29 00:00:00
+Leaver,PepsiAmerics,PAS.N^C10 (expired),1998-01-29 00:00:00
+Leaver,Caliber Sys,CBB.N^A98 (expired),1998-01-27 00:00:00
+Joiner,Summit Bancorp,SUB.N^C01 (expired),1998-01-27 00:00:00
+Leaver,Echo Bay Mines,ECO.A^B03 (expired),1998-01-20 00:00:00
+Joiner,Former Bl Stores,BIG.N^I24 (expired),1998-01-20 00:00:00
+Leaver,Barnett Banks,BBI.N^A98 (expired),1998-01-12 00:00:00
+Joiner,Lehman Bros Hldg,LEH.N^I08 (expired),1998-01-12 00:00:00
+Joiner,Ameren,AEE.N ,1998-01-02 00:00:00
+Leaver,Union Electric,UEP.N^L97 (expired),1998-01-02 00:00:00
+Leaver,Fleming,FLM.N^D03 (expired),1997-12-24 00:00:00
+Joiner,Omnicom Group,OMC.N ,1997-12-24 00:00:00
+Joiner,Cincinnati Fin,CINF.OQ ,1997-12-18 00:00:00
+Leaver,HFS Inc,HFS.N^L97 (expired),1997-12-18 00:00:00
+Leaver,Beverly Enter,BEV.N^L97 (expired),1997-12-04 00:00:00
+Joiner,Truist Financial,TFC.N ,1997-12-04 00:00:00
+Leaver,Citi Glb Market,SB.N^K97 (expired),1997-11-28 00:00:00
+Joiner,Synovus Fin,SNV.N^A26 (expired),1997-11-28 00:00:00
+Joiner,FirstEnergy,FE.N ,1997-11-07 00:00:00
+Leaver,Ohio Edison,OEC.N^K97 (expired),1997-11-07 00:00:00
+Joiner,HBO & COMPANY,HBOC.O^A99 (expired),1997-10-23 00:00:00
+Leaver,Louisiana Land,LLX.N^J97 (expired),1997-10-23 00:00:00
+Leaver,Stride Rite,SRR.N^H07 (expired),1997-10-07 00:00:00
+Joiner,Yum! Brands,YUM.N ,1997-10-07 00:00:00
+Leaver,Amdahl Corp,AMH.A^J97 (expired),1997-09-15 00:00:00
+Joiner,KLA Corp,KLAC.OQ ,1997-09-15 00:00:00
+Leaver,Tandem,TDM.N^I97 (expired),1997-09-01 00:00:00
+Joiner,iHeartCommns,CCU.N^G08 (expired),1997-09-01 00:00:00
+Leaver,Nynex,NYN.N^H97 (expired),1997-08-15 00:00:00
+Joiner,State Street,STT.N ,1997-08-15 00:00:00
+Leaver,Fort James,FJ.N^K00 (expired),1997-08-14 00:00:00
+Joiner,Fort James,FJ.N^K00 (expired),1997-08-13 00:00:00
+Leaver,Arkla,NAE.N^H97 (expired),1997-08-06 00:00:00
+Joiner,Huntington Banc,HBAN.OQ ,1997-08-06 00:00:00
+Joiner,Mirage Resorts,MIR.N^E00 (expired),1997-08-06 00:00:00
+Leaver,TXU Gas,ENS.N^H97 (expired),1997-08-05 00:00:00
+Leaver,Mcdonnell Dougl,MD.N^H97 (expired),1997-08-01 00:00:00
+Joiner,O-I Glass,OI.N ,1997-08-01 00:00:00
+Joiner,Progressive,PGR.N ,1997-08-01 00:00:00
+Joiner,APA US,APA.OQ ,1997-07-25 00:00:00
+Joiner,Anadarko Petrol,APC.N^H19 (expired),1997-07-25 00:00:00
+Leaver,Devon SFS Oper,SFS.N^H00 (expired),1997-07-25 00:00:00
+Leaver,Intergraph,INGR.OQ^L06 (expired),1997-07-25 00:00:00
+Joiner,Corebridge Fincl,SAI.N^L98 (expired),1997-07-16 00:00:00
+Leaver,Gidding & Lewis,GIDL.O^J97 (expired),1997-07-16 00:00:00
+Leaver,Great West Fn,GWF.N^G97 (expired),1997-07-01 00:00:00
+Joiner,WMI Holdings,WM.N^I08 (expired),1997-07-01 00:00:00
+Joiner,Equifax,EFX.N ,1997-06-18 00:00:00
+Leaver,PanEnergy,PEL.N^F97 (expired),1997-06-18 00:00:00
+Joiner,Countrywide Fncl,CFC.N^G08 (expired),1997-06-17 00:00:00
+Leaver,USLIFE,USH.N^F97 (expired),1997-06-17 00:00:00
+Leaver,Commonwelth Gen,PVN.N^F97 (expired),1997-06-10 00:00:00
+Joiner,Providian Finl,PVN.N^J05 (expired),1997-06-10 00:00:00
+Joiner,Charles Schwab,SCHW.N ,1997-05-30 00:00:00
+Leaver,Morgan Stan Grp,MS.N^F97 (expired),1997-05-30 00:00:00
+Joiner,Cardinal Health,CAH.N ,1997-05-23 00:00:00
+Leaver,Conrail,CRR.N^F97 (expired),1997-05-23 00:00:00
+Joiner,Adobe,ADBE.OQ ,1997-05-06 00:00:00
+Leaver,Santa Fe Pacific,GLD.N^E97 (expired),1997-05-05 00:00:00
+Leaver,Morton Intl,MII.N^F99 (expired),1997-04-30 00:00:00
+Joiner,Morton Intl,MII.N^F99 (expired),1997-04-30 00:00:00
+Joiner,PTC,PTC.OQ ,1997-04-03 00:00:00
+Leaver,Pac Telesis,PAC.N^D97 (expired),1997-04-03 00:00:00
+Leaver,Aon Grp,AAL.N^B97 (expired),1997-01-14 00:00:00
+Joiner,CNO Fincl Grp,CNC.N^H02 (expired),1997-01-14 00:00:00
+Leaver,Amer Marine Rec,BOAT.O^D99 (expired),1997-01-07 00:00:00
+Joiner,Encompass Health,HRC.N^C03 (expired),1997-01-07 00:00:00
+Joiner,Autozone,AZO.N ,1996-12-31 00:00:00
+Joiner,Global Cros Nrt,FRO.N^I99 (expired),1996-12-31 00:00:00
+Leaver,Luby's,LUB.N^E22 (expired),1996-12-31 00:00:00
+Leaver,Ryans Restaurant,RYAN.OQ^K06 (expired),1996-12-31 00:00:00
+Leaver,Sholand,SHN.N^G00 (expired),1996-12-31 00:00:00
+Joiner,Thermo Fisher,TMO.N ,1996-12-31 00:00:00
+Leaver,Bally Enter,BLY.N^L96 (expired),1996-12-18 00:00:00
+Joiner,Guidant,GDT.N^D06 (expired),1996-12-18 00:00:00
+Joiner,MBIA,MBI.N ,1996-12-02 00:00:00
+Leaver,XPO CNW,CNW.N^J15 (expired),1996-12-02 00:00:00
+Joiner,Iqvia,RX.N^C10 (expired),1996-11-04 00:00:00
+Leaver,Yellow DE,YELL.OQ^H23 (expired),1996-11-04 00:00:00
+Joiner,Anadarko Hldg,UPR.N^G00 (expired),1996-10-16 00:00:00
+Joiner,Nokia of America,LU.N^L06 (expired),1996-10-01 00:00:00
+Leaver,Outboard Marine,OM.N^I97 (expired),1996-10-01 00:00:00
+Joiner,Dell,DELL.OQ^J13 (expired),1996-09-06 00:00:00
+Leaver,Varity,VAT.N^I96 (expired),1996-09-06 00:00:00
+Joiner,ATI,ALT.N^K99 (expired),1996-08-16 00:00:00
+Joiner,HFS Inc,HFS.N^L97 (expired),1996-08-16 00:00:00
+Leaver,Pursuit,VVI.N^G04 (expired),1996-08-16 00:00:00
+Leaver,Reworld Waste,OG.N^C01 (expired),1996-08-16 00:00:00
+Leaver,Teledyne,TDY.N^H96 (expired),1996-08-16 00:00:00
+Joiner,Veritas Soft,SEG.N^K00 (expired),1996-08-16 00:00:00
+Joiner,Battle Mtn Gold,BMG.N^A01 (expired),1996-07-20 00:00:00
+Leaver,Caleres,CAL.N ,1996-07-20 00:00:00
+Leaver,Aetna Health MA,USHC.O^G96 (expired),1996-07-19 00:00:00
+Joiner,MGIC Investment,MTG.N ,1996-07-19 00:00:00
+Leaver,Amercn Greetin,AM^H13 (expired),1996-07-01 00:00:00
+Joiner,Amercn Greetin,AM.N^H13 (expired),1996-07-01 00:00:00
+Joiner,CVS Health,CVS.N ,1996-07-01 00:00:00
+Leaver,Raytheon,RTN.N^L97 (expired),1996-07-01 00:00:00
+Joiner,Raytheon,RTN.N^D20 (expired),1996-07-01 00:00:00
+Leaver,Rockwell Automat,ROK.N ,1996-07-01 00:00:00
+Joiner,Rockwell Automat,ROK.N ,1996-07-01 00:00:00
+Leaver,Siemens Medical,SMS^G00 (expired),1996-07-01 00:00:00
+Joiner,Siemens Medical,SMS.N^G00 (expired),1996-07-01 00:00:00
+Leaver,Premark Intl,PMI.N^K99 (expired),1996-05-31 00:00:00
+Joiner,Tupperware,TUP.N^I24 (expired),1996-05-31 00:00:00
+Joiner,Aon,AON.N ,1996-04-23 00:00:00
+Leaver,LMTS,LOR.N^D96 (expired),1996-04-23 00:00:00
+Leaver,First Interstat,I.N^D96 (expired),1996-04-01 00:00:00
+Joiner,MCI,WCOEQ.OQ^G02 (expired),1996-04-01 00:00:00
+Leaver,Cray Research,CYR.N^G96 (expired),1996-03-28 00:00:00
+Joiner,EMC US,EMC.N^I16 (expired),1996-03-28 00:00:00
+Joiner,Conseco Finl,GNT.N^G98 (expired),1996-03-13 00:00:00
+Leaver,Federal Paper,FBO.N^C96 (expired),1996-03-13 00:00:00
+Joiner,Fifth Third,FITB.OQ ,1996-03-08 00:00:00
+Leaver,Handleman,HDL.N^C08 (expired),1996-03-08 00:00:00
+Leaver,Nortel Ntwrks NA,BNET.O^B96 (expired),1996-02-29 00:00:00
+Joiner,Nortel Ntwrks NA,BAY.N^H98 (expired),1996-02-29 00:00:00
+Leaver,AB,CCB.N^B96 (expired),1996-02-12 00:00:00
+Joiner,Nortel Ntwrks NA,BNET.O^B96 (expired),1996-02-12 00:00:00
+Joiner,CNH Ind,CSE.N^K99 (expired),1996-01-22 00:00:00
+Leaver,Cox Comm,PZS.N^L99 (expired),1996-01-22 00:00:00
+Joiner,3Com,COMS.OQ^D10 (expired),1996-01-02 00:00:00
+Leaver,Fst Fidelty Banc,FFB.N^A96 (expired),1996-01-02 00:00:00
+Joiner,ITT,ITT.N ,1996-01-02 00:00:00
+Joiner,Hartford Insur,HIG.N ,1995-12-20 00:00:00
+Leaver,Morrison Knudsen,MRN.N^G96 (expired),1995-12-20 00:00:00
+Leaver,Zurn Industry,ZRN.N^F98 (expired),1995-12-20 00:00:00
+Joiner,LSI,LSI.OQ^E14 (expired),1995-12-14 00:00:00
+Leaver,Kimberly-Clrk,SPP.N^L95 (expired),1995-12-13 00:00:00
+Joiner,Comerica,CMA.N^B26 (expired),1995-12-01 00:00:00
+Leaver,FIRST CHICAGO,FNB.N^L95 (expired),1995-12-01 00:00:00
+Joiner,First Chicgo NBD,FCN.N^J98 (expired),1995-12-01 00:00:00
+Joiner,Humana DE,HUM.N ,1995-12-01 00:00:00
+Leaver,Shawmut,SNC.N^K95 (expired),1995-12-01 00:00:00
+Joiner,Caliber Sys,CBB.N^A98 (expired),1995-11-29 00:00:00
+Joiner,PPL,PPL.N ,1995-11-27 00:00:00
+Leaver,Freeport Mcmoran,FCXb.N^K95 (expired),1995-11-13 00:00:00
+Joiner,Freeport Mcmoran,FCX.N ,1995-11-13 00:00:00
+Joiner,Macy's,M.N ,1995-11-08 00:00:00
+Leaver,ZTAC,ZE.N^E98 (expired),1995-11-08 00:00:00
+Joiner,Pioneer Hi Bred,PHB.N^J99 (expired),1995-11-07 00:00:00
+Leaver,Pharmacia & Upjo,UPJ.N^K95 (expired),1995-11-03 00:00:00
+Joiner,Pharmacia Upjhn,PNU.N^C00 (expired),1995-11-03 00:00:00
+Leaver,Bassett Furn Ind,BSET.OQ ,1995-11-01 00:00:00
+Joiner,Comcast MO Grp,UMG.N^F00 (expired),1995-11-01 00:00:00
+Joiner,DXC Tech,DXC.N ,1995-10-31 00:00:00
+Leaver,First Mississipp,FRM.N^L96 (expired),1995-10-23 00:00:00
+Joiner,US Bancorp,USB.N ,1995-10-23 00:00:00
+Joiner,Morgan Stan Grp,MS.N^F97 (expired),1995-09-22 00:00:00
+Leaver,Santa Fe Pac,SFX.N^I95 (expired),1995-09-22 00:00:00
+Leaver,Bruno's,BRNO.O^H95 (expired),1995-08-18 00:00:00
+Joiner,Willamette,WLL.N^C02 (expired),1995-08-18 00:00:00
+Leaver,Champion Homes,SKY.N ,1995-07-31 00:00:00
+Joiner,Freeport Mcmoran,FCXb.N^K95 (expired),1995-07-31 00:00:00
+Joiner,Allstate,ALL.N ,1995-07-13 00:00:00
+Leaver,SPX Tech,SPXC.N ,1995-07-13 00:00:00
+Leaver,Lotus Dev Corp,LOTS.O^H95 (expired),1995-07-05 00:00:00
+Joiner,RNYSC,RNB.N^L99 (expired),1995-07-05 00:00:00
+Leaver,HARRAH S,HET.N^A08 (expired),1995-07-03 00:00:00
+Joiner,HARRAH S,HET.N^A08 (expired),1995-07-03 00:00:00
+Joiner,Infinera Optical,TLAB.OQ^L13 (expired),1995-07-03 00:00:00
+Leaver,M/A-COM,MAI.N^G95 (expired),1995-07-03 00:00:00
+Joiner,Darden,DRI.N ,1995-05-30 00:00:00
+Joiner,Fruit of Loom,FTL.N^E00 (expired),1995-05-30 00:00:00
+Leaver,Oshkosh B'Gosh,GOSHA.OQ^G05 (expired),1995-05-30 00:00:00
+Leaver,XMH,HMX.N^K08 (expired),1995-05-30 00:00:00
+Leaver,Doosan Bobcat No,CKL.N^E95 (expired),1995-05-22 00:00:00
+Leaver,Continental Corp,CIC.N^E95 (expired),1995-05-10 00:00:00
+Joiner,Loews,L.N ,1995-05-10 00:00:00
+Joiner,Avis Budget Grp,CAR.OQ ,1995-05-01 00:00:00
+Leaver,eSystems,ESY.N^E95 (expired),1995-05-01 00:00:00
+Joiner,Firstgroup Intl,LDW.N^L00 (expired),1995-04-03 00:00:00
+Leaver,Safety-Kleen Sys,SK.N^F00 (expired),1995-04-03 00:00:00
+Joiner,BONY Mellon,BK.N ,1995-03-31 00:00:00
+Leaver,Maxus Energy,MXS.N^F95 (expired),1995-03-31 00:00:00
+Joiner,Applied,AMAT.OQ ,1995-03-16 00:00:00
+Joiner,Lockheed,LMT.N ,1995-03-16 00:00:00
+Leaver,Lockheed,LK.N^C95 (expired),1995-03-16 00:00:00
+Leaver,Martin Maretta,ML.N^C95 (expired),1995-03-16 00:00:00
+Joiner,Boston,BSX.N ,1995-02-24 00:00:00
+Leaver,Natl Education,NEC.N^F97 (expired),1995-02-24 00:00:00
+Joiner,GPU Inc,GPU.N^K01 (expired),1995-02-09 00:00:00
+Leaver,Pet,PT.N^E95 (expired),1995-02-09 00:00:00
+Joiner,Graphics Prpty,SGI.N^K05 (expired),1995-01-18 00:00:00
+Leaver,Transco Energy,E.N^E95 (expired),1995-01-18 00:00:00
+Joiner,3M,MMM.N ,1994-12-30 00:00:00
+Joiner,AB,CCB.N^B96 (expired),1994-12-30 00:00:00
+Joiner,ABB Installation,TNB.N^E12 (expired),1994-12-30 00:00:00
+Joiner,ADP,ADP.OQ ,1994-12-30 00:00:00
+Joiner,AEP Inc,AEP.OQ ,1994-12-30 00:00:00
+Joiner,AEP Texas,CSR.N^F00 (expired),1994-12-30 00:00:00
+Joiner,AIG,AIG.N ,1994-12-30 00:00:00
+Joiner,ALZA,AZA.N^F01 (expired),1994-12-30 00:00:00
+Joiner,AMD,AMD.OQ ,1994-12-30 00:00:00
+Joiner,ASARCO,AR.N^K99 (expired),1994-12-30 00:00:00
+Joiner,AT and T Corp,T.N^K05 (expired),1994-12-30 00:00:00
+Joiner,AT&T,T.N ,1994-12-30 00:00:00
+Joiner,AT&T Teleholding,AIT.N^J99 (expired),1994-12-30 00:00:00
+Joiner,Abbott,ABT.N ,1994-12-30 00:00:00
+Joiner,Aeroquip-Vickers,ANV.N^D99 (expired),1994-12-30 00:00:00
+Joiner,Aetna,AET.N^K18 (expired),1994-12-30 00:00:00
+Joiner,Aetna Health MA,USHC.O^G96 (expired),1994-12-30 00:00:00
+Joiner,Air Prdcts,APD.N ,1994-12-30 00:00:00
+Joiner,Alberto Culver,ACV.N^K06 (expired),1994-12-30 00:00:00
+Joiner,Albertson,ABS.N^F06 (expired),1994-12-30 00:00:00
+Joiner,Alcan,AL.N^K07 (expired),1994-12-30 00:00:00
+Joiner,Alcatel Lct Hldg,DIGI.O^I98 (expired),1994-12-30 00:00:00
+Joiner,Allerg,AGN.N^C15 (expired),1994-12-30 00:00:00
+Joiner,Alltel,AT.N^K07 (expired),1994-12-30 00:00:00
+Joiner,Alpha Appalachia,MEE.N^F11 (expired),1994-12-30 00:00:00
+Joiner,Altria Group,MO.N ,1994-12-30 00:00:00
+Joiner,Amcr,AMCR.N ,1994-12-30 00:00:00
+Joiner,Amdahl Corp,AMH.A^J97 (expired),1994-12-30 00:00:00
+Joiner,Amer Marine Rec,BOAT.O^D99 (expired),1994-12-30 00:00:00
+Joiner,Amercn Greetin,AM^H13 (expired),1994-12-30 00:00:00
+Joiner,American Airline,AMR.N^A12 (expired),1994-12-30 00:00:00
+Joiner,American Express,AXP.N ,1994-12-30 00:00:00
+Joiner,American Stores,ASC.N^F99 (expired),1994-12-30 00:00:00
+Joiner,Amgen,AMGN.OQ ,1994-12-30 00:00:00
+Joiner,Anheuser-Busch,BUD.N^K08 (expired),1994-12-30 00:00:00
+Joiner,Aon Grp,AAL.N^B97 (expired),1994-12-30 00:00:00
+Joiner,Apple,AAPL.OQ ,1994-12-30 00:00:00
+Joiner,Applied Biosyst,PKN.N^E99 (expired),1994-12-30 00:00:00
+Joiner,Archer Daniels,ADM.N ,1994-12-30 00:00:00
+Joiner,Arkla,NAE.N^H97 (expired),1994-12-30 00:00:00
+Joiner,Armco,AS.N^I99 (expired),1994-12-30 00:00:00
+Joiner,Ashland,ASH.N ,1994-12-30 00:00:00
+Joiner,Atlantic Richfld,ARC.N^D00 (expired),1994-12-30 00:00:00
+Joiner,Autodesk,ADSK.OQ ,1994-12-30 00:00:00
+Joiner,Avery Dennison,AVY.N ,1994-12-30 00:00:00
+Joiner,Avon Prdcts,AVP.N^A20 (expired),1994-12-30 00:00:00
+Joiner,BD,BDX.N ,1994-12-30 00:00:00
+Joiner,BP Nrth Amrc,AN.N^L98 (expired),1994-12-30 00:00:00
+Joiner,Baker Hughes,BKR.OQ ,1994-12-30 00:00:00
+Joiner,Ball,BALL.N ,1994-12-30 00:00:00
+Joiner,Bally Enter,BLY.N^L96 (expired),1994-12-30 00:00:00
+Joiner,Bank America,BAC.N^I98 (expired),1994-12-30 00:00:00
+Joiner,Bank One,ONE.N^G04 (expired),1994-12-30 00:00:00
+Joiner,Barnett Banks,BBI.N^A98 (expired),1994-12-30 00:00:00
+Joiner,Barrick Mining,B.N ,1994-12-30 00:00:00
+Joiner,Bassett Furn Ind,BSET.OQ ,1994-12-30 00:00:00
+Joiner,Bath & Body,BBWI.N ,1994-12-30 00:00:00
+Joiner,Bausch & Lomb,BOL.N^J07 (expired),1994-12-30 00:00:00
+Joiner,Baxter Intl,BAX.N ,1994-12-30 00:00:00
+Joiner,Bellsouth US,BLS.N^A07 (expired),1994-12-30 00:00:00
+Joiner,Best Foods,BFO.N^J00 (expired),1994-12-30 00:00:00
+Joiner,Bethlehem Steel,BHMSQ.OB^A04 (expired),1994-12-30 00:00:00
+Joiner,Beverly Enter,BEV.N^L97 (expired),1994-12-30 00:00:00
+Joiner,Biomet,BMET.OQ^J07 (expired),1994-12-30 00:00:00
+Joiner,Bk of Boston,BKB.N^J99 (expired),1994-12-30 00:00:00
+Joiner,Black & Decker,BDK.N^C10 (expired),1994-12-30 00:00:00
+Joiner,Bnfcal Co,BNL.N^F98 (expired),1994-12-30 00:00:00
+Joiner,Boeing,BA.N ,1994-12-30 00:00:00
+Joiner,BofAML,BAC.N ,1994-12-30 00:00:00
+Joiner,Briggs,BGG.N^G20 (expired),1994-12-30 00:00:00
+Joiner,Bristol-Myers,BMY.N ,1994-12-30 00:00:00
+Joiner,Brown Formn,BFb.N ,1994-12-30 00:00:00
+Joiner,Browning-Ferris,BFI.N^H99 (expired),1994-12-30 00:00:00
+Joiner,Bruno's,BRNO.O^H95 (expired),1994-12-30 00:00:00
+Joiner,Brunswick Corp,BC.N ,1994-12-30 00:00:00
+Joiner,Burlington Nrth,BNI.N^B10 (expired),1994-12-30 00:00:00
+Joiner,Burlington Res,BR.N^D06 (expired),1994-12-30 00:00:00
+Joiner,CA,CA.OQ^K18 (expired),1994-12-30 00:00:00
+Joiner,CBS Co,CBS.N^E00 (expired),1994-12-30 00:00:00
+Joiner,CR Bard,BCR.N^L17 (expired),1994-12-30 00:00:00
+Joiner,CSX,CSX.OQ ,1994-12-30 00:00:00
+Joiner,Caleres,CAL.N ,1994-12-30 00:00:00
+Joiner,Campbell's Co,CPB.OQ ,1994-12-30 00:00:00
+Joiner,Caterpillar,CAT.N ,1994-12-30 00:00:00
+Joiner,CenterPnt Energy,CNP.N ,1994-12-30 00:00:00
+Joiner,Centex,CTX.N^H09 (expired),1994-12-30 00:00:00
+Joiner,Champion Homes,SKY.N ,1994-12-30 00:00:00
+Joiner,Champion Intl,CHA.N^F00 (expired),1994-12-30 00:00:00
+Joiner,ChampionX.,NLC.N^L99 (expired),1994-12-30 00:00:00
+Joiner,Charming Shoppes,CHRS.OQ^F12 (expired),1994-12-30 00:00:00
+Joiner,Chevron,CVX.N ,1994-12-30 00:00:00
+Joiner,Chubb NJ,CB.N^A16 (expired),1994-12-30 00:00:00
+Joiner,Cigna Group,CI.N ,1994-12-30 00:00:00
+Joiner,Cinergy,CIN.N^D06 (expired),1994-12-30 00:00:00
+Joiner,Circuit City,CC.N^K08 (expired),1994-12-30 00:00:00
+Joiner,Cisco Systems,CSCO.OQ ,1994-12-30 00:00:00
+Joiner,Citi Glb Market,SB.N^K97 (expired),1994-12-30 00:00:00
+Joiner,Citigroup,C.N ,1994-12-30 00:00:00
+Joiner,Clorox,CLX.N ,1994-12-30 00:00:00
+Joiner,Coca-Cola,KO.N ,1994-12-30 00:00:00
+Joiner,Colgate,CL.N ,1994-12-30 00:00:00
+Joiner,Columbia Energy,CG.N^K00 (expired),1994-12-30 00:00:00
+Joiner,Comcast,CMCSK.OQ^L15 (expired),1994-12-30 00:00:00
+Joiner,CommScope LLC,ANDW.OQ^A08 (expired),1994-12-30 00:00:00
+Joiner,Commonwelth Gen,PVN.N^F97 (expired),1994-12-30 00:00:00
+Joiner,Compaq Latin,DEC.N^F98 (expired),1994-12-30 00:00:00
+Joiner,Conagra Brands,CAG.N ,1994-12-30 00:00:00
+Joiner,ConocoPhillips,COP.N ,1994-12-30 00:00:00
+Joiner,Conrail,CRR.N^F97 (expired),1994-12-30 00:00:00
+Joiner,Cons Natural Gas,CNG.N^A00 (expired),1994-12-30 00:00:00
+Joiner,Consolidated Edi,ED.N ,1994-12-30 00:00:00
+Joiner,Constell Energy,CEG.N^C12 (expired),1994-12-30 00:00:00
+Joiner,Continental Corp,CIC.N^E95 (expired),1994-12-30 00:00:00
+Joiner,Cooper Inds,CBE.N^L12 (expired),1994-12-30 00:00:00
+Joiner,Cooper Tire,CTB.N^F21 (expired),1994-12-30 00:00:00
+Joiner,Corebridge Life,AGC.N^H01 (expired),1994-12-30 00:00:00
+Joiner,Corestates Finl,CFL.N^D98 (expired),1994-12-30 00:00:00
+Joiner,Corning,GLW.N ,1994-12-30 00:00:00
+Joiner,Costco Wholesale,COST.OQ ,1994-12-30 00:00:00
+Joiner,Cox Comm,PZS.N^L99 (expired),1994-12-30 00:00:00
+Joiner,Crane NXT,CXT.N ,1994-12-30 00:00:00
+Joiner,Cray Research,CYR.N^G96 (expired),1994-12-30 00:00:00
+Joiner,Crown Holdings,CCK.N ,1994-12-30 00:00:00
+Joiner,Cummins,CMI.N ,1994-12-30 00:00:00
+Joiner,Cyprus Amax,CYM.N^L99 (expired),1994-12-30 00:00:00
+Joiner,DII Indus,DI.N^I98 (expired),1994-12-30 00:00:00
+Joiner,DTE Energy,DTE.N ,1994-12-30 00:00:00
+Joiner,Dana Corp,DCN.N^C06 (expired),1994-12-30 00:00:00
+Joiner,Data General,DGN.N^J99 (expired),1994-12-30 00:00:00
+Joiner,Deere,DE.N ,1994-12-30 00:00:00
+Joiner,Delta Air,DAL.N^J05 (expired),1994-12-30 00:00:00
+Joiner,Deluxe,DLX.N ,1994-12-30 00:00:00
+Joiner,Deutsche Bk,BT.N^F99 (expired),1994-12-30 00:00:00
+Joiner,Devon SFS Oper,SFS.N^H00 (expired),1994-12-30 00:00:00
+Joiner,Dillard,DDS.N ,1994-12-30 00:00:00
+Joiner,Dominion US,D.N ,1994-12-30 00:00:00
+Joiner,Doosan Bobcat No,CKL.N^E95 (expired),1994-12-30 00:00:00
+Joiner,Dover,DOV.N ,1994-12-30 00:00:00
+Joiner,Dow Chem,DOW.N^I17 (expired),1994-12-30 00:00:00
+Joiner,Dow Jones & Co,DJ.N^L07 (expired),1994-12-30 00:00:00
+Joiner,Duke Energy,DUK.N ,1994-12-30 00:00:00
+Joiner,Dun & Bradstreet,DNB.N^B19 (expired),1994-12-30 00:00:00
+Joiner,EIDP,DD.N^I17 (expired),1994-12-30 00:00:00
+Joiner,EMD Millipore,MIL.N^G10 (expired),1994-12-30 00:00:00
+Joiner,ETC Sunoco Hldg,SUN.N^J12 (expired),1994-12-30 00:00:00
+Joiner,Eastern Enter,EFU.N^K00 (expired),1994-12-30 00:00:00
+Joiner,Eastman Chemical,EMN.N ,1994-12-30 00:00:00
+Joiner,Eastman Kodak,EK.N^A12 (expired),1994-12-30 00:00:00
+Joiner,Eaton Corp,ETN.N ,1994-12-30 00:00:00
+Joiner,Echlin Inc,ECH.N^G98 (expired),1994-12-30 00:00:00
+Joiner,Echo Bay Mines,ECO.A^B03 (expired),1994-12-30 00:00:00
+Joiner,Ecolab,ECL.N ,1994-12-30 00:00:00
+Joiner,Edison Intl,EIX.N ,1994-12-30 00:00:00
+Joiner,El Paso CGP,CGP.N^A01 (expired),1994-12-30 00:00:00
+Joiner,Emerson Electric,EMR.N ,1994-12-30 00:00:00
+Joiner,Energy Future Hd,TXU.N^J07 (expired),1994-12-30 00:00:00
+Joiner,Engelhard,EC.N^F06 (expired),1994-12-30 00:00:00
+Joiner,Entergy,ETR.N ,1994-12-30 00:00:00
+Joiner,Eron Dissolution,ENE.N^A02 (expired),1994-12-30 00:00:00
+Joiner,Exelon,EXC.OQ ,1994-12-30 00:00:00
+Joiner,Exxon Mobil,XOM.N ,1994-12-30 00:00:00
+Joiner,FIRST CHICAGO,FNB.N^L95 (expired),1994-12-30 00:00:00
+Joiner,FMC,FMC.N ,1994-12-30 00:00:00
+Joiner,Fannie Mae,FNM.N^G10 (expired),1994-12-30 00:00:00
+Joiner,FedEx,FDX.N ,1994-12-30 00:00:00
+Joiner,Federal Paper,FBO.N^C96 (expired),1994-12-30 00:00:00
+Joiner,First Data,FDC.N^I07 (expired),1994-12-30 00:00:00
+Joiner,First Interstat,I.N^D96 (expired),1994-12-30 00:00:00
+Joiner,First Mississipp,FRM.N^L96 (expired),1994-12-30 00:00:00
+Joiner,FleetBoston Fin,FBF.N^D04 (expired),1994-12-30 00:00:00
+Joiner,Fleetwood Enter,FLE.N^A09 (expired),1994-12-30 00:00:00
+Joiner,Fleming,FLM.N^D03 (expired),1994-12-30 00:00:00
+Joiner,Foot Locker,FL.N^I25 (expired),1994-12-30 00:00:00
+Joiner,Ford Motor,F.N ,1994-12-30 00:00:00
+Joiner,Fort James,FJ.N^K00 (expired),1994-12-30 00:00:00
+Joiner,Foter Wheler,FWC.N^K02 (expired),1994-12-30 00:00:00
+Joiner,Freddie Mac,FRE.N^G10 (expired),1994-12-30 00:00:00
+Joiner,Freeport-Mc,PD.N^C07 (expired),1994-12-30 00:00:00
+Joiner,Fst Fidelty Banc,FFB.N^A96 (expired),1994-12-30 00:00:00
+Joiner,GE,GE.N ,1994-12-30 00:00:00
+Joiner,GTE,GTE.N^G00 (expired),1994-12-30 00:00:00
+Joiner,Gap,GAP.N ,1994-12-30 00:00:00
+Joiner,General Dynamics,GD.N ,1994-12-30 00:00:00
+Joiner,General Mills,GIS.N ,1994-12-30 00:00:00
+Joiner,General Re,GRN.N^L98 (expired),1994-12-30 00:00:00
+Joiner,Genuine Parts,GPC.N ,1994-12-30 00:00:00
+Joiner,Georgia-Pacific,GP.N^L05 (expired),1994-12-30 00:00:00
+Joiner,Gian of Maryland,GFSa.A^K98 (expired),1994-12-30 00:00:00
+Joiner,Gidding & Lewis,GIDL.O^J97 (expired),1994-12-30 00:00:00
+Joiner,Gillette,G.N^J05 (expired),1994-12-30 00:00:00
+Joiner,Globe Life,GL.N ,1994-12-30 00:00:00
+Joiner,Golden West,GDW.N^J06 (expired),1994-12-30 00:00:00
+Joiner,Goodrich,GR.N^G12 (expired),1994-12-30 00:00:00
+Joiner,Goodyear Tire,GT.OQ ,1994-12-30 00:00:00
+Joiner,Great Atlantic,GAP.N^L10 (expired),1994-12-30 00:00:00
+Joiner,Great Lakes Chem,GLK.N^G05 (expired),1994-12-30 00:00:00
+Joiner,Great West Fn,GWF.N^G97 (expired),1994-12-30 00:00:00
+Joiner,H&R Block,HRB.N ,1994-12-30 00:00:00
+Joiner,HARRAH S,HET.N^A08 (expired),1994-12-30 00:00:00
+Joiner,HCA,HCA.N^K06 (expired),1994-12-30 00:00:00
+Joiner,HF Ahmanson Co,AHM.N^J98 (expired),1994-12-30 00:00:00
+Joiner,HP,HPQ.N ,1994-12-30 00:00:00
+Joiner,HSBC Fnce,HI.N^C03 (expired),1994-12-30 00:00:00
+Joiner,Halliburton,HAL.N ,1994-12-30 00:00:00
+Joiner,Handleman,HDL.N^C08 (expired),1994-12-30 00:00:00
+Joiner,Harcourt Gen,H.N^G01 (expired),1994-12-30 00:00:00
+Joiner,Harland Clarke,JH.N^E07 (expired),1994-12-30 00:00:00
+Joiner,Hasbro,HAS.OQ ,1994-12-30 00:00:00
+Joiner,Hawkeye Acqsn,MDP.N^L21 (expired),1994-12-30 00:00:00
+Joiner,Helmerich,HP.N ,1994-12-30 00:00:00
+Joiner,Hercules,HPC.N^K08 (expired),1994-12-30 00:00:00
+Joiner,Hershey,HSY.N ,1994-12-30 00:00:00
+Joiner,Hess,HES.N^G25 (expired),1994-12-30 00:00:00
+Joiner,Hillshire Brands,HSH.N^H14 (expired),1994-12-30 00:00:00
+Joiner,Historic TW,TWX.N^A01 (expired),1994-12-30 00:00:00
+Joiner,Home Depot,HD.N ,1994-12-30 00:00:00
+Joiner,Homestake,HM.N^L01 (expired),1994-12-30 00:00:00
+Joiner,Honeywell Intl,HON.OQ ,1994-12-30 00:00:00
+Joiner,Howmet,HWM.N ,1994-12-30 00:00:00
+Joiner,IBM,IBM.N ,1994-12-30 00:00:00
+Joiner,ITT Co,ITT.N^B98 (expired),1994-12-30 00:00:00
+Joiner,Illinois Tool,ITW.N ,1994-12-30 00:00:00
+Joiner,Inco,N.N^K06 (expired),1994-12-30 00:00:00
+Joiner,Intel,INTC.OQ ,1994-12-30 00:00:00
+Joiner,Intergraph,INGR.OQ^L06 (expired),1994-12-30 00:00:00
+Joiner,Interpublic Grp,IPG.N^K25 (expired),1994-12-30 00:00:00
+Joiner,Intl Flavors,IFF.N ,1994-12-30 00:00:00
+Joiner,Intl Paper,IP.N ,1994-12-30 00:00:00
+Joiner,JP Morgan,JPM.N ,1994-12-30 00:00:00
+Joiner,Jefferson-Pilot,JP.N^D06 (expired),1994-12-30 00:00:00
+Joiner,Johnson Cntrl,JCI.N^I16 (expired),1994-12-30 00:00:00
+Joiner,Johnson cntrls,JCI.N ,1994-12-30 00:00:00
+Joiner,Johnson&Johnson,JNJ.N ,1994-12-30 00:00:00
+Joiner,Jostens,JOS.N^E00 (expired),1994-12-30 00:00:00
+Joiner,KB Home,KBH.N ,1994-12-30 00:00:00
+Joiner,Kate Spade & Co,KATE.N^G17 (expired),1994-12-30 00:00:00
+Joiner,Kellanova,K.N^L25 (expired),1994-12-30 00:00:00
+Joiner,Kerr-McGee,KMG.N^H06 (expired),1994-12-30 00:00:00
+Joiner,KeyCorp,KEY.N ,1994-12-30 00:00:00
+Joiner,Kimberly Clark,KMB.OQ ,1994-12-30 00:00:00
+Joiner,Kimberly-Clrk,SPP.N^L95 (expired),1994-12-30 00:00:00
+Joiner,King World Prod,KWP.N^K99 (expired),1994-12-30 00:00:00
+Joiner,Knight Ridder,KRI.N^F06 (expired),1994-12-30 00:00:00
+Joiner,Kraft Heinz Food,HNZ.N^F13 (expired),1994-12-30 00:00:00
+Joiner,Kroger,KR.N ,1994-12-30 00:00:00
+Joiner,L3harris Tech,LHX.N ,1994-12-30 00:00:00
+Joiner,LMTS,LOR.N^D96 (expired),1994-12-30 00:00:00
+Joiner,LNC,LNC.N ,1994-12-30 00:00:00
+Joiner,Lilly,LLY.N ,1994-12-30 00:00:00
+Joiner,Linde,LIN.OQ ,1994-12-30 00:00:00
+Joiner,Lockheed,LK.N^C95 (expired),1994-12-30 00:00:00
+Joiner,Longs Drug Store,LDG.N^J08 (expired),1994-12-30 00:00:00
+Joiner,Lotus Dev Corp,LOTS.O^H95 (expired),1994-12-30 00:00:00
+Joiner,Louisiana Land,LLX.N^J97 (expired),1994-12-30 00:00:00
+Joiner,Louisiana-Pacifc,LPX.N ,1994-12-30 00:00:00
+Joiner,Lowe's,LOW.N ,1994-12-30 00:00:00
+Joiner,Luby's,LUB.N^E22 (expired),1994-12-30 00:00:00
+Joiner,M/A-COM,MAI.N^G95 (expired),1994-12-30 00:00:00
+Joiner,MANOR CARE,MNR.N^I98 (expired),1994-12-30 00:00:00
+Joiner,MBNA,KRB.N^A06 (expired),1994-12-30 00:00:00
+Joiner,MCI Comm,MCIC.O^I98 (expired),1994-12-30 00:00:00
+Joiner,MI 2009,MZ.N^E08 (expired),1994-12-30 00:00:00
+Joiner,Mallinckro,MKG.N^J00 (expired),1994-12-30 00:00:00
+Joiner,Marathn Oil,MRO.N^K24 (expired),1994-12-30 00:00:00
+Joiner,Marriott Intnl,MAR.OQ ,1994-12-30 00:00:00
+Joiner,Marsh McLennan,MRSH.N ,1994-12-30 00:00:00
+Joiner,Martin Maretta,ML.N^C95 (expired),1994-12-30 00:00:00
+Joiner,Masco,MAS.N ,1994-12-30 00:00:00
+Joiner,Mattel,MAT.OQ ,1994-12-30 00:00:00
+Joiner,Maxus Energy,MXS.N^F95 (expired),1994-12-30 00:00:00
+Joiner,May Department,MAY.N^H05 (expired),1994-12-30 00:00:00
+Joiner,McDermott Intern,MDR.N^A20 (expired),1994-12-30 00:00:00
+Joiner,Mcdonald's Corp,MCD.N ,1994-12-30 00:00:00
+Joiner,Mcdonnell Dougl,MD.N^H97 (expired),1994-12-30 00:00:00
+Joiner,Mead,MEA.N^A02 (expired),1994-12-30 00:00:00
+Joiner,Medtronic,MDT.N ,1994-12-30 00:00:00
+Joiner,Mellon Financial,MEL.N^G07 (expired),1994-12-30 00:00:00
+Joiner,Mercantile Store,MST.N^H98 (expired),1994-12-30 00:00:00
+Joiner,Merck & Co,MRK.N ,1994-12-30 00:00:00
+Joiner,Merrill Lyn,MER.N^A09 (expired),1994-12-30 00:00:00
+Joiner,Micro Focus,NOVL.OQ^D11 (expired),1994-12-30 00:00:00
+Joiner,Micron Tech,MU.OQ ,1994-12-30 00:00:00
+Joiner,Microsoft,MSFT.OQ ,1994-12-30 00:00:00
+Joiner,Mobil,MOB.N^K99 (expired),1994-12-30 00:00:00
+Joiner,Molson Coors,TAP.N ,1994-12-30 00:00:00
+Joiner,Moore Wallace,MWI.N^C04 (expired),1994-12-30 00:00:00
+Joiner,Morgan Stanley,MS.N ,1994-12-30 00:00:00
+Joiner,Morrison Knudsen,MRN.N^G96 (expired),1994-12-30 00:00:00
+Joiner,Morton Intl,MII.N^F99 (expired),1994-12-30 00:00:00
+Joiner,Motorola,MSI.N ,1994-12-30 00:00:00
+Joiner,Motors GUC Trust,GM.N^F09 (expired),1994-12-30 00:00:00
+Joiner,NACCO Industries,NC.N ,1994-12-30 00:00:00
+Joiner,National City,NCC.N^A09 (expired),1994-12-30 00:00:00
+Joiner,Natl Education,NEC.N^F97 (expired),1994-12-30 00:00:00
+Joiner,Natl Semiconduct,NSM.N^I11 (expired),1994-12-30 00:00:00
+Joiner,Natl Serv Inds,NSI.N^H03 (expired),1994-12-30 00:00:00
+Joiner,Navistar Intl,NAV.N^B07 (expired),1994-12-30 00:00:00
+Joiner,Nestle Purina,RAL.N^L01 (expired),1994-12-30 00:00:00
+Joiner,New York Times,NYT.N ,1994-12-30 00:00:00
+Joiner,Newell Brands,NWL.OQ ,1994-12-30 00:00:00
+Joiner,Newmont Corp,NEM.N ,1994-12-30 00:00:00
+Joiner,Nextera Energy,NEE.N ,1994-12-30 00:00:00
+Joiner,Niagara Mohwk Hl,NMK.N^A02 (expired),1994-12-30 00:00:00
+Joiner,Nicor,GAS.N^L11 (expired),1994-12-30 00:00:00
+Joiner,Nike,NKE.N ,1994-12-30 00:00:00
+Joiner,Nordstrom,JWN.N^E25 (expired),1994-12-30 00:00:00
+Joiner,Norfolk Southern,NSC.N ,1994-12-30 00:00:00
+Joiner,Nortel Networks,NT.N^A09 (expired),1994-12-30 00:00:00
+Joiner,Northrop Grumman,NOC.N ,1994-12-30 00:00:00
+Joiner,Northrp Grm Spce,TRW.N^L02 (expired),1994-12-30 00:00:00
+Joiner,Nucor,NUE.N ,1994-12-30 00:00:00
+Joiner,Nynex,NYN.N^H97 (expired),1994-12-30 00:00:00
+Joiner,ONEOK,OKE.N ,1994-12-30 00:00:00
+Joiner,Occidental,OXY.N ,1994-12-30 00:00:00
+Joiner,OfficeMax,OMX.N^K13 (expired),1994-12-30 00:00:00
+Joiner,Ohio Edison,OEC.N^K97 (expired),1994-12-30 00:00:00
+Joiner,Old Carco,C.N^K98 (expired),1994-12-30 00:00:00
+Joiner,Old Copper Co,JCP.N^E20 (expired),1994-12-30 00:00:00
+Joiner,Oracle,ORCL.N ,1994-12-30 00:00:00
+Joiner,Oracle America,JAVA.OQ^B10 (expired),1994-12-30 00:00:00
+Joiner,Oryx Energy,ORX.N^B99 (expired),1994-12-30 00:00:00
+Joiner,Oshkosh B'Gosh,GOSHA.OQ^G05 (expired),1994-12-30 00:00:00
+Joiner,Outboard Marine,OM.N^I97 (expired),1994-12-30 00:00:00
+Joiner,Owens Corning,OWC.N^L02 (expired),1994-12-30 00:00:00
+Joiner,PG&E Us,PCG.N ,1994-12-30 00:00:00
+Joiner,PNC Finl Svc,PNC.N ,1994-12-30 00:00:00
+Joiner,PPG Inds,PPG.N ,1994-12-30 00:00:00
+Joiner,PSEG,PEG.N ,1994-12-30 00:00:00
+Joiner,Pac Telesis,PAC.N^D97 (expired),1994-12-30 00:00:00
+Joiner,Paccar de,PCAR.OQ ,1994-12-30 00:00:00
+Joiner,PacifiCorp,PPW.N^L99 (expired),1994-12-30 00:00:00
+Joiner,Pacific Enter,PET.N^F98 (expired),1994-12-30 00:00:00
+Joiner,Pall,PLL.N^H15 (expired),1994-12-30 00:00:00
+Joiner,PanEnergy,PEL.N^F97 (expired),1994-12-30 00:00:00
+Joiner,Paramount Skydan,PSKY.OQ ,1994-12-30 00:00:00
+Joiner,Park Hotels,HLT.N^J07 (expired),1994-12-30 00:00:00
+Joiner,Parker-Hannifin,PH.N ,1994-12-30 00:00:00
+Joiner,PennzEnergy,PZE.N^H99 (expired),1994-12-30 00:00:00
+Joiner,Peoples US IL,PGL.N^B07 (expired),1994-12-30 00:00:00
+Joiner,Pep Boys - Manny,PBY.N^B16 (expired),1994-12-30 00:00:00
+Joiner,PepsiAmerics,PAS.N^C10 (expired),1994-12-30 00:00:00
+Joiner,PepsiCo,PEP.OQ ,1994-12-30 00:00:00
+Joiner,Pet,PT.N^E95 (expired),1994-12-30 00:00:00
+Joiner,Pfizer,PFE.N ,1994-12-30 00:00:00
+Joiner,Pharmacia,PHA.N^D03 (expired),1994-12-30 00:00:00
+Joiner,Pharmacia & Upjo,UPJ.N^K95 (expired),1994-12-30 00:00:00
+Joiner,Pitney Bowes,PBI.N ,1994-12-30 00:00:00
+Joiner,Placer Dome,PDG.N^C06 (expired),1994-12-30 00:00:00
+Joiner,Potlatchdeltic,PCH.OQ^B26 (expired),1994-12-30 00:00:00
+Joiner,Premark Intl,PMI.N^K99 (expired),1994-12-30 00:00:00
+Joiner,Prgres Enrgy,PGN.N^G12 (expired),1994-12-30 00:00:00
+Joiner,Primary PDC,PRD.N^J01 (expired),1994-12-30 00:00:00
+Joiner,Procter Gamble,PG.N ,1994-12-30 00:00:00
+Joiner,Pultegroup,PHM.N ,1994-12-30 00:00:00
+Joiner,Pursuit,VVI.N^G04 (expired),1994-12-30 00:00:00
+Joiner,Quaker Oats Co,OAT.N^H01 (expired),1994-12-30 00:00:00
+Joiner,RR Donnelley,RRD.N^B22 (expired),1994-12-30 00:00:00
+Joiner,RS Legacy,RSH.N^B15 (expired),1994-12-30 00:00:00
+Joiner,Raychem,RYC.N^H99 (expired),1994-12-30 00:00:00
+Joiner,Raytheon,RTN.N^L97 (expired),1994-12-30 00:00:00
+Joiner,Reebok Internati,RBK.N^B06 (expired),1994-12-30 00:00:00
+Joiner,Revvity,RVTY.N ,1994-12-30 00:00:00
+Joiner,Reworld Waste,OG.N^C01 (expired),1994-12-30 00:00:00
+Joiner,Reynolds Metals,RLM.N^E00 (expired),1994-12-30 00:00:00
+Joiner,Ricoh USA,IKN.N^K08 (expired),1994-12-30 00:00:00
+Joiner,Rite Aid,RAD.N^J23 (expired),1994-12-30 00:00:00
+Joiner,Rockwell Automat,ROK.N ,1994-12-30 00:00:00
+Joiner,Rohm Haas,ROH.N^D09 (expired),1994-12-30 00:00:00
+Joiner,Rowan,RDC.N^D19 (expired),1994-12-30 00:00:00
+Joiner,Rtx Corp,RTX.N ,1994-12-30 00:00:00
+Joiner,Rubbermaid,RBD.N^C99 (expired),1994-12-30 00:00:00
+Joiner,Russell,RML.N^H06 (expired),1994-12-30 00:00:00
+Joiner,Ryans Restaurant,RYAN.OQ^K06 (expired),1994-12-30 00:00:00
+Joiner,Ryder,R.N ,1994-12-30 00:00:00
+Joiner,Ryerson,RYI.N^J07 (expired),1994-12-30 00:00:00
+Joiner,S&P Global,SPGI.N ,1994-12-30 00:00:00
+Joiner,SPX Tech,SPXC.N ,1994-12-30 00:00:00
+Joiner,SPX Tech,GSX.N^J98 (expired),1994-12-30 00:00:00
+Joiner,Safeco,SAF.N^I08 (expired),1994-12-30 00:00:00
+Joiner,Safety-Kleen Sys,SK.N^F00 (expired),1994-12-30 00:00:00
+Joiner,Santa Fe Pac,SFX.N^I95 (expired),1994-12-30 00:00:00
+Joiner,Santa Fe Pacific,GLD.N^E97 (expired),1994-12-30 00:00:00
+Joiner,Schering-Plough,SGP.N^K09 (expired),1994-12-30 00:00:00
+Joiner,Scient Atlanta,SFA.N^B06 (expired),1994-12-30 00:00:00
+Joiner,Sears,KM.N^L02 (expired),1994-12-30 00:00:00
+Joiner,Sears Roebuck,S.N^C05 (expired),1994-12-30 00:00:00
+Joiner,Service corp,SCI.N ,1994-12-30 00:00:00
+Joiner,Sfty Kln,SK.N^E98 (expired),1994-12-30 00:00:00
+Joiner,Shawmut,SNC.N^K95 (expired),1994-12-30 00:00:00
+Joiner,Shell,SHEL.N ,1994-12-30 00:00:00
+Joiner,Sherwin-Williams,SHW.N ,1994-12-30 00:00:00
+Joiner,Sholand,SHN.N^G00 (expired),1994-12-30 00:00:00
+Joiner,Siemens Medical,SMS^G00 (expired),1994-12-30 00:00:00
+Joiner,Sigma Aldrich,SIAL.OQ^K15 (expired),1994-12-30 00:00:00
+Joiner,Slb Limited,SLB.N ,1994-12-30 00:00:00
+Joiner,Smurfit-Stone,STO.N^K98 (expired),1994-12-30 00:00:00
+Joiner,Snap-On,SNA.N ,1994-12-30 00:00:00
+Joiner,Sonat,SNT.N^J99 (expired),1994-12-30 00:00:00
+Joiner,Southern Co,SO.N ,1994-12-30 00:00:00
+Joiner,Southwest,LUV.N ,1994-12-30 00:00:00
+Joiner,Springs Inds,SMI.N^I01 (expired),1994-12-30 00:00:00
+Joiner,Sprint Commns DE,S.N^G13 (expired),1994-12-30 00:00:00
+Joiner,St Jude Med,STJ.N^A17 (expired),1994-12-30 00:00:00
+Joiner,Stanley Black,SWK.N ,1994-12-30 00:00:00
+Joiner,Stride Rite,SRR.N^H07 (expired),1994-12-30 00:00:00
+Joiner,SunTrust Banks,STI.N^L19 (expired),1994-12-30 00:00:00
+Joiner,Suntory Global,BEAM.N^E14 (expired),1994-12-30 00:00:00
+Joiner,Supervalu,SVU.N^J18 (expired),1994-12-30 00:00:00
+Joiner,Sysco,SYY.N ,1994-12-30 00:00:00
+Joiner,TCI Commun,TCOMA.O^C99 (expired),1994-12-30 00:00:00
+Joiner,TE corp,AMP.N^D99 (expired),1994-12-30 00:00:00
+Joiner,TJX,TJX.N ,1994-12-30 00:00:00
+Joiner,TXU Gas,ENS.N^H97 (expired),1994-12-30 00:00:00
+Joiner,Tandem,TDM.N^I97 (expired),1994-12-30 00:00:00
+Joiner,Target,TGT.N ,1994-12-30 00:00:00
+Joiner,Tegna,TGNA.N ,1994-12-30 00:00:00
+Joiner,Tektronix,TEK.N^K07 (expired),1994-12-30 00:00:00
+Joiner,Teledyne,TDY.N^H96 (expired),1994-12-30 00:00:00
+Joiner,Temple-Inland,TIN.N^B12 (expired),1994-12-30 00:00:00
+Joiner,Tenet Healthcare,THC.N ,1994-12-30 00:00:00
+Joiner,Tenneco,TEN.N^K22 (expired),1994-12-30 00:00:00
+Joiner,Texaco,TX.N^J01 (expired),1994-12-30 00:00:00
+Joiner,Texas Instrument,TXN.OQ ,1994-12-30 00:00:00
+Joiner,Textron,TXT.N ,1994-12-30 00:00:00
+Joiner,Thl/Cannae,CEN.N^K07 (expired),1994-12-30 00:00:00
+Joiner,Times Mirror,TMC.N^F00 (expired),1994-12-30 00:00:00
+Joiner,Timken,TKR.N ,1994-12-30 00:00:00
+Joiner,Toys R US,TOY.N^G05 (expired),1994-12-30 00:00:00
+Joiner,Trane Tech,TT.N ,1994-12-30 00:00:00
+Joiner,Transamerica,TA.N^G99 (expired),1994-12-30 00:00:00
+Joiner,Transco Energy,E.N^E95 (expired),1994-12-30 00:00:00
+Joiner,Travelers,TRV.N ,1994-12-30 00:00:00
+Joiner,Tribune Media,TRB.N^L07 (expired),1994-12-30 00:00:00
+Joiner,U. S. Steel,X.N^F25 (expired),1994-12-30 00:00:00
+Joiner,US Airways Group,U.N^H02 (expired),1994-12-30 00:00:00
+Joiner,US Surgical,USS.N^J98 (expired),1994-12-30 00:00:00
+Joiner,USF & G CORP,FG.N^D98 (expired),1994-12-30 00:00:00
+Joiner,USLIFE,USH.N^F97 (expired),1994-12-30 00:00:00
+Joiner,UST DE,UST.N^A09 (expired),1994-12-30 00:00:00
+Joiner,Unicom Corp,UCM.N^J00 (expired),1994-12-30 00:00:00
+Joiner,Unilever,UN.N^K20 (expired),1994-12-30 00:00:00
+Joiner,Union Camp,UCC.N^D99 (expired),1994-12-30 00:00:00
+Joiner,Union Carbide,UK.N^B01 (expired),1994-12-30 00:00:00
+Joiner,Union Electric,UEP.N^L97 (expired),1994-12-30 00:00:00
+Joiner,Union Pacific,UNP.N ,1994-12-30 00:00:00
+Joiner,Unisys,UIS.N ,1994-12-30 00:00:00
+Joiner,UnitedHealth,UNH.N ,1994-12-30 00:00:00
+Joiner,Unocal,UCL.N^H05 (expired),1994-12-30 00:00:00
+Joiner,Unum Group,UNM.N ,1994-12-30 00:00:00
+Joiner,VF,VFC.N ,1994-12-30 00:00:00
+Joiner,Varity,VAT.N^I96 (expired),1994-12-30 00:00:00
+Joiner,Verizon,VZ.N ,1994-12-30 00:00:00
+Joiner,Verizon Americas,ATI.N^F99 (expired),1994-12-30 00:00:00
+Joiner,Vivendi Exchang,VO.N^L00 (expired),1994-12-30 00:00:00
+Joiner,W R Grace,GRA.N^I21 (expired),1994-12-30 00:00:00
+Joiner,WM Wrigley,WWY.N^J08 (expired),1994-12-30 00:00:00
+Joiner,WW Grainger,GWW.N ,1994-12-30 00:00:00
+Joiner,Wachovia,WB.N^H01 (expired),1994-12-30 00:00:00
+Joiner,Wachovia Corp,WB.N^A09 (expired),1994-12-30 00:00:00
+Joiner,Walgreens Hldg,WBA.OQ^H25 (expired),1994-12-30 00:00:00
+Joiner,Walmart,WMT.OQ ,1994-12-30 00:00:00
+Joiner,Walt Disney,DIS.N ,1994-12-30 00:00:00
+Joiner,Warner Lambert,WLA.N^F00 (expired),1994-12-30 00:00:00
+Joiner,Waste Mgmt Hldg,WMX.N^G98 (expired),1994-12-30 00:00:00
+Joiner,Wells Fargo,WFC.N^K98 (expired),1994-12-30 00:00:00
+Joiner,Wells Fargo,WFC.N ,1994-12-30 00:00:00
+Joiner,Wendys Intl,WEN.N^I08 (expired),1994-12-30 00:00:00
+Joiner,Western Atlas,WAI.N^H98 (expired),1994-12-30 00:00:00
+Joiner,Weyerhaeuser,WY.N ,1994-12-30 00:00:00
+Joiner,Whirlpool,WHR.N ,1994-12-30 00:00:00
+Joiner,Whirlpool Intl,MYG.N^D06 (expired),1994-12-30 00:00:00
+Joiner,Williams,WMB.N ,1994-12-30 00:00:00
+Joiner,Winn-Dixie,WIN.N^B05 (expired),1994-12-30 00:00:00
+Joiner,Worthington Entp,WOR ,1994-12-30 00:00:00
+Joiner,Wyeth,WYE.N^J09 (expired),1994-12-30 00:00:00
+Joiner,XMH,HMX.N^K08 (expired),1994-12-30 00:00:00
+Joiner,XPO CNW,CNW.N^J15 (expired),1994-12-30 00:00:00
+Joiner,Xcel Energy,XEL.OQ ,1994-12-30 00:00:00
+Joiner,Xerox Hlngs,XRX.OQ ,1994-12-30 00:00:00
+Joiner,Yellow DE,YELL.OQ^H23 (expired),1994-12-30 00:00:00
+Joiner,ZTAC,ZE.N^E98 (expired),1994-12-30 00:00:00
+Joiner,Zurn Industry,ZRN.N^F98 (expired),1994-12-30 00:00:00
+Joiner,eSystems,ESY.N^E95 (expired),1994-12-30 00:00:00
